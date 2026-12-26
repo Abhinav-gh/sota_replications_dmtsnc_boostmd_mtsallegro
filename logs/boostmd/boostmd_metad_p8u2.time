@@ -1,0 +1,2 @@
+gpu=6 env=mace wall_s=44573 rc=0
+cmd=python experiments/e14_baselines/boostmd.py metad --engine boost --run-tag _p8u2 --ps 2500 --checkpoint-ps 50 --resume

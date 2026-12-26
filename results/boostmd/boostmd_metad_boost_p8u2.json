@@ -1,0 +1,26 @@
+{
+ "engine": "boost",
+ "ref_every": 10,
+ "run_tag": "_p8u2",
+ "ps": 2500.0,
+ "finite": true,
+ "hills": 5000,
+ "ms_per_step": 17.814887833288008,
+ "T_mean": 316.7584653333757,
+ "height_kjmol": 1.2,
+ "sigma_rad": 0.35,
+ "pace": 500,
+ "biasfactor": 6.0,
+ "phi_atoms": [
+  7,
+  2,
+  4,
+  6
+ ],
+ "psi_atoms": [
+  2,
+  4,
+  6,
+  3
+ ]
+}

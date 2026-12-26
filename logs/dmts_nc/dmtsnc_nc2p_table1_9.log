@@ -1,0 +1,9 @@
+step 6000: T 300.4 K, T_mid 303.4 K, rewinds 0
+step 12000: T 301.8 K, T_mid 304.9 K, rewinds 0
+step 18000: T 302.7 K, T_mid 305.8 K, rewinds 0
+step 24000: T 301.6 K, T_mid 304.7 K, rewinds 0
+step 30000: T 301.3 K, T_mid 304.3 K, rewinds 0
+step 36000: T 301.8 K, T_mid 304.9 K, rewinds 0
+step 42000: T 300.5 K, T_mid 303.6 K, rewinds 0
+step 48000: T 299.6 K, T_mid 302.6 K, rewinds 0
+nc_nc2p_huge_1-6: 15.38 ns/day (5.619 ms/fs), T 300.9 K, D_O 1.53, rewinds 0

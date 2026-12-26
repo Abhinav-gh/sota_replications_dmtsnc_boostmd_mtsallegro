@@ -1,0 +1,2 @@
+gpu=5 env=mace rc=none (continued in the next segment)
+cmd=python experiments/e14_baselines/boostmd.py stab --ps 5000 --run-tag _p8u2 --checkpoint-ps 50 --resume --stab-tag _5ns_p8u2

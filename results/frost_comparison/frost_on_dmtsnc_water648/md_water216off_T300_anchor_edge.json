@@ -1,0 +1,104 @@
+{
+ "run": "water216off_T300",
+ "n_atoms": 648,
+ "config": {
+  "run": "water216off_T300",
+  "student": "data/models/students/water216off_T300_f45c16.pt",
+  "compile": "default",
+  "start": 9000,
+  "fs": 2000,
+  "dt": 1.0,
+  "ensemble": "nvt",
+  "friction": 0.001,
+  "ramp": "",
+  "mode": "sync",
+  "resonance_fraction": 0.22,
+  "k0": 2,
+  "k_max": 16,
+  "fixed_k": "",
+  "monitor": "",
+  "no_rollback": false,
+  "fixed_uncertified": false,
+  "no_teacher": false,
+  "teacher_fs": 10000,
+  "seed": 0,
+  "tile": 1,
+  "edge_forces": true,
+  "never_lose": true,
+  "hmr": 0.0,
+  "period_fs": 16.78,
+  "frames": false,
+  "no_derived_lists": true,
+  "tag": "anchor_edge"
+ },
+ "arms": {
+  "teacher": {
+   "ms_per_fs": 5.747919440298574,
+   "mean_T": 291.4081750355306,
+   "window_ms_per_fs": [
+    5.718384897802025,
+    5.777453982795123
+   ],
+   "joules_per_ps": 1366.0688000001014
+  },
+  "adaptive": {
+   "ms_per_fs": 5.725666944985278,
+   "reached_fs": 2000.0,
+   "mean_k": 1.0,
+   "teacher_calls": 2002,
+   "events": [
+    {
+     "t": 2.0,
+     "k": 2,
+     "clause": "magnitude",
+     "action": "rollback",
+     "why": "staleness 19.149 > 2.0"
+    },
+    {
+     "t": 2.0,
+     "k": 2,
+     "clause": "never-lose",
+     "action": "baseline",
+     "why": "staleness 19.149 > 2.0"
+    }
+   ],
+   "baseline_steps": 2000,
+   "student_steps": 13,
+   "n_rollbacks": 1,
+   "n_refusals": 0,
+   "stopped": false,
+   "staleness_mean": 16.16712919483593,
+   "staleness_max": 20.263654524133706,
+   "energy_end_meV_per_atom": 1.9875332863317274,
+   "k_trace": [
+    [
+     2.0,
+     1
+    ],
+    [
+     102.0,
+     1
+    ],
+    [
+     302.0,
+     1
+    ],
+    [
+     702.0,
+     1
+    ],
+    [
+     1502.0,
+     1
+    ],
+    [
+     2000.0,
+     1
+    ]
+   ],
+   "mean_T": 290.07023277077144,
+   "joules_per_ps": 1391.6290000006557,
+   "speedup": 1.0038864459856132
+  }
+ }
+}

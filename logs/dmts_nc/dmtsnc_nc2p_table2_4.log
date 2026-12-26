@@ -1,0 +1,4 @@
+step 7000: T 302.1 K, T_mid 305.3 K, rewinds 0
+step 14000: T 302.3 K, T_mid 305.4 K, rewinds 0
+step 21000: T 302.1 K, T_mid 305.2 K, rewinds 0
+nc_nc2p_dhfr_hhf_1-7: 8.42 ns/day (10.264 ms/fs), T 302.0 K, D_O 0.98, rewinds 0

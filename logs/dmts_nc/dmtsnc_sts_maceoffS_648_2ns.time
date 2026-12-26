@@ -1,0 +1,2 @@
+gpu=7 env=fennol wall_s=4309 rc=0
+cmd=python experiments/e14_baselines/dmts_nc.py md --teacher third_party/fennol-pmc/mace_off_small.fnx --box data/baselines/dmts/watersmall.xyz --cell 18.643 --ps 2000 --checkpoint-ps 100 --resume --log-every 10000 --tag sts_maceoffS_648_2ns

@@ -1,0 +1,2 @@
+gpu=4 env=mace wall_s=952 rc=0
+cmd=env TAG=vsboost_f10 FRICTION=0.01 RUN_TAG=_p8u2 bash scripts/boost_pipeline.sh boost 10

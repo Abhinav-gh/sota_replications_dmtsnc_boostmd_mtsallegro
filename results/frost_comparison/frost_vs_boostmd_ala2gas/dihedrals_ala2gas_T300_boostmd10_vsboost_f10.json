@@ -1,0 +1,90 @@
+{
+ "files": [
+  "data/results/e13/frames_ala2gas_T300_boostmd10_vsboost_f10.npz"
+ ],
+ "runs": {
+  "frames_ala2gas_T300_boostmd10_vsboost_f10": {
+   "teacher": {
+    "runs": 64,
+    "ps": 3200.0,
+    "populations_committed": {
+     "beta": 0.9272120214699553,
+     "alphaR": 0.07273587348627665,
+     "alphaL": 5.2105043768236766e-05
+    },
+    "transitions": {
+     "beta->alphaR": 84,
+     "alphaR->beta": 84,
+     "beta->alphaL": 1,
+     "alphaL->beta": 1
+    },
+    "n_transitions": 170,
+    "transitions_per_ns": 53.125
+   },
+   "boostmd10": {
+    "runs": 64,
+    "ps": 3200.0,
+    "populations_committed": {
+     "beta": 0.969896853162276,
+     "alphaR": 0.02632538953608851,
+     "alphaL": 0.0037777573016355235
+    },
+    "transitions": {
+     "alphaR->beta": 48,
+     "beta->alphaR": 42,
+     "beta->alphaL": 17,
+     "alphaL->beta": 17,
+     "alphaL->alphaR": 7,
+     "alphaR->alphaL": 8
+    },
+    "n_transitions": 139,
+    "transitions_per_ns": 43.4375
+   }
+  }
+ },
+ "pooled": {
+  "teacher": {
+   "runs": 64,
+   "ps": 3200.0,
+   "populations_committed": {
+    "beta": 0.9272120214699553,
+    "alphaR": 0.07273587348627665,
+    "alphaL": 5.2105043768236766e-05
+   },
+   "transitions": {
+    "beta->alphaR": 84,
+    "alphaR->beta": 84,
+    "beta->alphaL": 1,
+    "alphaL->beta": 1
+   },
+   "n_transitions": 170,
+   "transitions_per_ns": 53.125,
+   "hist_L1_vs_teacher": 0.0
+  },
+  "boostmd10": {
+   "runs": 64,
+   "ps": 3200.0,
+   "populations_committed": {
+    "beta": 0.969896853162276,
+    "alphaR": 0.02632538953608851,
+    "alphaL": 0.0037777573016355235
+   },
+   "transitions": {
+    "alphaR->beta": 48,
+    "beta->alphaR": 42,
+    "beta->alphaL": 17,
+    "alphaL->beta": 17,
+    "alphaL->alphaR": 7,
+    "alphaR->alphaL": 8
+   },
+   "n_transitions": 139,
+   "transitions_per_ns": 43.4375,
+   "hist_L1_vs_teacher": 0.8020499999999999,
+   "halves_L1_vs_teacher": [
+    0.7557750000000001,
+    0.8527500000000001
+   ]
+  }
+ },
+ "teacher_copy_halves_L1": 0.080025
+}

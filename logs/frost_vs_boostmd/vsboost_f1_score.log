@@ -1,0 +1,18 @@
+frames_ala2gas_T300_vsboost.npz: teacher T 293.5 K, D 1.681 A2/ps, own spread VDOS 0.0244 RDF 0.0055
+  adaptive: VDOS 0.0133 RDF 0.0034 T +0.5 K D ratio 0.998 -> pass
+  fixed10: VDOS 1.5068 RDF 0.2098 T +1033462540698818048.0 K D ratio 65019164742569.656 -> FAIL
+  fixed2: VDOS 0.0147 RDF 0.0035 T -0.7 K D ratio 0.997 -> pass
+  fixed3: VDOS 0.0703 RDF 0.0128 T +11.8 K D ratio 0.996 -> FAIL
+teacher       3200.0 ps | beta 0.966 alphaR 0.034 alphaL 0.000 | transitions 239 (74.7/ns) | hist L1 0.000
+adaptive      3200.0 ps | beta 0.965 alphaR 0.035 alphaL 0.000 | transitions 224 (70.0/ns) | hist L1 0.058
+fixed2        3200.0 ps | beta 0.965 alphaR 0.034 alphaL 0.000 | transitions 216 (67.5/ns) | hist L1 0.057
+fixed3        3200.0 ps | beta 0.955 alphaR 0.044 alphaL 0.002 | transitions 290 (90.6/ns) | hist L1 0.096
+fixed10         26.9 ps | beta 0.606 alphaR 0.083 alphaL 0.061 | transitions 15 (558.0/ns) | hist L1 0.510
+teacher copy halves L1: 0.126
+-> data/results/e13/dihedrals_ala2gas_T300_vsboost.json
+frames_ala2gas_T300_boostmd10_vsboost.npz: teacher T 293.5 K, D 1.681 A2/ps, own spread VDOS 0.0244 RDF 0.0055
+  boostmd10: VDOS 0.9658 RDF 1.1018 T +2439708901873973248.0 K D ratio 15586594478331398.000 -> FAIL
+teacher       3200.0 ps | beta 0.966 alphaR 0.034 alphaL 0.000 | transitions 239 (74.7/ns) | hist L1 0.000
+boostmd10     3200.0 ps | beta 0.331 alphaR 0.292 alphaL 0.377 | transitions 1833 (572.8/ns) | hist L1 1.691
+teacher copy halves L1: 0.126
+-> data/results/e13/dihedrals_ala2gas_T300_boostmd10_vsboost.json

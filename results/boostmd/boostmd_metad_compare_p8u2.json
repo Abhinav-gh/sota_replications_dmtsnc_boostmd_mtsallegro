@@ -1,0 +1,39 @@
+{
+ "run_tag": "_p8u2",
+ "hills_in_checkpoints": {
+  "ref": 5100,
+  "boost_p8u2": 5000
+ },
+ "hills_used": 5000,
+ "window_ps": 2500.0,
+ "boost_first_T_above_1000K_ps": null,
+ "boost_T_mean_K_in_window": 316.7584653333757,
+ "boost_vs_ref": {
+  "grid_points_below_20kJmol": 1603,
+  "rmse_kjmol": 2.615822218241414,
+  "mae_kjmol": 2.0593976580063145,
+  "max_abs_kjmol": 9.233529200990311,
+  "a_min_phi_psi_deg": [
+   85.0,
+   -75.0
+  ],
+  "b_min_phi_psi_deg": [
+   165.0,
+   -165.0
+  ]
+ },
+ "ref_window_vs_ref_all": {
+  "grid_points_below_20kJmol": 1616,
+  "rmse_kjmol": 0.1967954275640389,
+  "mae_kjmol": 0.1599984080394991,
+  "max_abs_kjmol": 0.6537002216170933,
+  "a_min_phi_psi_deg": [
+   85.0,
+   -75.0
+  ],
+  "b_min_phi_psi_deg": [
+   85.0,
+   -75.0
+  ]
+ }
+}

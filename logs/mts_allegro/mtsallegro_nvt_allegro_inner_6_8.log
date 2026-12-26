@@ -1,0 +1,178 @@
+$FROST/experiments/e14_baselines/mts_allegro.py:285: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(o[AtomicDataDict.TOTAL_ENERGY_KEY]), o[AtomicDataDict.FORCE_KEY].detach().double()
+$FROST/experiments/e14_baselines/mts_allegro.py:612: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  st = torch.load(eq_path, map_location=dev)
+$FROST/experiments/e14_baselines/mts_allegro.py:285: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(o[AtomicDataDict.TOTAL_ENERGY_KEY]), o[AtomicDataDict.FORCE_KEY].detach().double()
+allegro: 10 ps, T nan K
+allegro: 20 ps, T nan K
+allegro: 30 ps, T nan K
+allegro: 40 ps, T nan K
+allegro: 50 ps, T nan K
+allegro: 60 ps, T 298.4 K
+allegro: 70 ps, T 313.9 K
+allegro: 80 ps, T 291.7 K
+allegro: 90 ps, T 283.1 K
+allegro: 100 ps, T 302.7 K
+allegro: 110 ps, T 290.9 K
+allegro: 120 ps, T 295.7 K
+allegro: 130 ps, T 300.0 K
+allegro: 140 ps, T 306.6 K
+allegro: 150 ps, T 287.4 K
+allegro: 160 ps, T 295.8 K
+allegro: 170 ps, T 304.9 K
+allegro: 180 ps, T 298.2 K
+allegro: 190 ps, T 300.5 K
+allegro: 200 ps, T 304.4 K
+allegro: 210 ps, T 297.1 K
+allegro: 220 ps, T 296.6 K
+allegro: 230 ps, T 300.6 K
+allegro: 240 ps, T 303.2 K
+allegro: 250 ps, T 294.8 K
+allegro: 260 ps, T 298.5 K
+allegro: 270 ps, T 304.2 K
+allegro: 280 ps, T 297.1 K
+allegro: 290 ps, T 306.4 K
+allegro: 300 ps, T 297.8 K
+allegro: 310 ps, T 291.8 K
+allegro: 320 ps, T 295.8 K
+allegro: 330 ps, T 289.9 K
+allegro: 340 ps, T 296.1 K
+allegro: 350 ps, T 305.6 K
+allegro: 360 ps, T 303.2 K
+allegro: 370 ps, T 296.6 K
+allegro: 380 ps, T 308.0 K
+allegro: 390 ps, T 312.8 K
+allegro: 400 ps, T 291.6 K
+allegro {"k": 1, "finite": true, "ms_per_fs": 154.25796033280247, "T_mean": 298.70327559857816, "D_O_A2_per_ps": 0.2453627760699033}
+inner: 10 ps, T nan K
+inner: 20 ps, T nan K
+inner: 30 ps, T nan K
+inner: 40 ps, T nan K
+inner: 50 ps, T nan K
+inner: 60 ps, T 298.7 K
+inner: 70 ps, T 304.3 K
+inner: 80 ps, T 292.0 K
+inner: 90 ps, T 295.3 K
+inner: 100 ps, T 303.1 K
+inner: 110 ps, T 298.1 K
+inner: 120 ps, T 303.3 K
+inner: 130 ps, T 299.4 K
+inner: 140 ps, T 307.5 K
+inner: 150 ps, T 304.7 K
+inner: 160 ps, T 301.0 K
+inner: 170 ps, T 288.1 K
+inner: 180 ps, T 305.4 K
+inner: 190 ps, T 301.6 K
+inner: 200 ps, T 301.2 K
+inner: 210 ps, T 291.3 K
+inner: 220 ps, T 290.3 K
+inner: 230 ps, T 298.9 K
+inner: 240 ps, T 288.7 K
+inner: 250 ps, T 291.2 K
+inner: 260 ps, T 300.0 K
+inner: 270 ps, T 304.1 K
+inner: 280 ps, T 299.2 K
+inner: 290 ps, T 302.4 K
+inner: 300 ps, T 289.3 K
+inner: 310 ps, T 306.2 K
+inner: 320 ps, T 302.7 K
+inner: 330 ps, T 299.8 K
+inner: 340 ps, T 306.4 K
+inner: 350 ps, T 307.2 K
+inner: 360 ps, T 301.3 K
+inner: 370 ps, T 299.0 K
+inner: 380 ps, T 294.0 K
+inner: 390 ps, T 300.7 K
+inner: 400 ps, T 304.5 K
+inner {"k": 1, "finite": true, "ms_per_fs": 15.1519205611675, "T_mean": 298.36273036663306, "D_O_A2_per_ps": 0.13529415726096086}
+{"allegro": {"OO": {"rmse": 0.0, "max_abs": 0.0}, "HH": {"rmse": 0.0, "max_abs": 0.0}, "HO": {"rmse": 0.0, "max_abs": 0.0}, "D_O_ratio": 1.0}, "inner": {"OO": {"rmse": 0.2080679632978095, "max_abs": 1.004152128914029}, "HH": {"rmse": 0.11102914830553616, "max_abs": 0.38802886340208653}, "HO": {"rmse": 0.2762727811582067, "max_abs": 2.8232061071627257}, "D_O_ratio": 0.5514045750053621}}
+$FROST/experiments/e14_baselines/mts_allegro.py:612: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  st = torch.load(eq_path, map_location=dev)
+$FROST/experiments/e14_baselines/mts_allegro.py:285: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(o[AtomicDataDict.TOTAL_ENERGY_KEY]), o[AtomicDataDict.FORCE_KEY].detach().double()
+6: 10 ps, T nan K
+6: 20 ps, T nan K
+6: 30 ps, T nan K
+6: 40 ps, T nan K
+6: 50 ps, T nan K
+6: 60 ps, T 296.7 K
+6: 70 ps, T 306.1 K
+6: 80 ps, T 303.8 K
+6: 90 ps, T 301.6 K
+6: 100 ps, T 285.2 K
+6: 110 ps, T 292.9 K
+6: 120 ps, T 303.5 K
+6: 130 ps, T 301.3 K
+6: 140 ps, T 312.1 K
+6: 150 ps, T 290.8 K
+6: 160 ps, T 307.1 K
+6: 170 ps, T 305.0 K
+6: 180 ps, T 291.7 K
+6: 190 ps, T 293.0 K
+6: 200 ps, T 280.7 K
+6: 210 ps, T 299.9 K
+6: 220 ps, T 297.6 K
+6: 230 ps, T 304.3 K
+6: 240 ps, T 304.7 K
+6: 250 ps, T 301.1 K
+6: 260 ps, T 298.9 K
+6: 270 ps, T 298.1 K
+6: 280 ps, T 303.2 K
+6: 290 ps, T 302.6 K
+6: 300 ps, T 296.6 K
+6: 310 ps, T 292.5 K
+6: 320 ps, T 299.0 K
+6: 330 ps, T 306.3 K
+6: 340 ps, T 311.2 K
+6: 350 ps, T 303.7 K
+6: 360 ps, T 295.3 K
+6: 370 ps, T 292.4 K
+6: 380 ps, T 301.1 K
+6: 390 ps, T 308.3 K
+6: 400 ps, T 288.6 K
+6 {"k": 6, "finite": true, "ms_per_fs": 41.560099338435855, "T_mean": 299.1409503924064, "D_O_A2_per_ps": 0.2533995531509663}
+8: 10 ps, T nan K
+8: 20 ps, T nan K
+8: 30 ps, T nan K
+8: 40 ps, T nan K
+8: 50 ps, T nan K
+8: 60 ps, T 293.8 K
+8: 70 ps, T 294.5 K
+8: 80 ps, T 301.6 K
+8: 90 ps, T 296.9 K
+8: 100 ps, T 303.0 K
+8: 110 ps, T 287.4 K
+8: 120 ps, T 296.2 K
+8: 130 ps, T 293.7 K
+8: 140 ps, T 299.7 K
+8: 150 ps, T 292.8 K
+8: 160 ps, T 297.1 K
+8: 170 ps, T 306.3 K
+8: 180 ps, T 302.5 K
+8: 190 ps, T 300.7 K
+8: 200 ps, T 297.6 K
+8: 210 ps, T 302.3 K
+8: 220 ps, T 310.2 K
+8: 230 ps, T 287.2 K
+8: 240 ps, T 291.0 K
+8: 250 ps, T 295.2 K
+8: 260 ps, T 298.2 K
+8: 270 ps, T 297.4 K
+8: 280 ps, T 300.4 K
+8: 290 ps, T 296.2 K
+8: 300 ps, T 298.0 K
+8: 310 ps, T 305.2 K
+8: 320 ps, T 302.7 K
+8: 330 ps, T 299.4 K
+8: 340 ps, T 307.3 K
+8: 350 ps, T 284.0 K
+8: 360 ps, T 294.3 K
+8: 370 ps, T 290.3 K
+8: 380 ps, T 306.1 K
+8: 390 ps, T 288.1 K
+8: 400 ps, T 295.6 K
+8 {"k": 8, "finite": true, "ms_per_fs": 35.17753478881248, "T_mean": 297.41026959826075, "D_O_A2_per_ps": 0.21853312517669013}

@@ -1,0 +1,18 @@
+{
+ "tag": "nc_nc2p_big_1-6_5ns",
+ "paper_row": "DMTS-NC 1-6",
+ "ns_sampled": 5.0,
+ "steps": 5002002,
+ "D_O_A2_per_ps": 0.1476195647497508,
+ "D_O_halves_A2_per_ps": [
+  0.14913584735774274,
+  0.14497050033176115
+ ],
+ "paper_D_A2_per_ps": 0.1461,
+ "paper_D_err": 0.0005,
+ "T_mean": 300.2160371950071,
+ "T_mid_mean": 303.2424297043196,
+ "rewinds": 0,
+ "ns_per_day_final": 29.764123532053592,
+ "D_O_final_json_1e-5_cm2_s": 1.476195647497508
+}

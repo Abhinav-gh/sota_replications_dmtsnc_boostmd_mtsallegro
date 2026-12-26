@@ -1,0 +1,46 @@
+$FROST/experiments/e14_baselines/mts_allegro.py:612: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  st = torch.load(eq_path, map_location=dev)
+$FROST/experiments/e14_baselines/mts_allegro.py:285: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(o[AtomicDataDict.TOTAL_ENERGY_KEY]), o[AtomicDataDict.FORCE_KEY].detach().double()
+2: 10 ps, T nan K
+2: 20 ps, T nan K
+2: 30 ps, T nan K
+2: 40 ps, T nan K
+2: 50 ps, T nan K
+2: 60 ps, T 298.9 K
+2: 70 ps, T 305.3 K
+2: 80 ps, T 300.3 K
+2: 90 ps, T 303.1 K
+2: 100 ps, T 302.4 K
+2: 110 ps, T 285.4 K
+2: 120 ps, T 295.1 K
+2: 130 ps, T 295.5 K
+2: 140 ps, T 296.8 K
+2: 150 ps, T 300.7 K
+2: 160 ps, T 294.4 K
+2: 170 ps, T 286.8 K
+2: 180 ps, T 302.3 K
+2: 190 ps, T 293.8 K
+2: 200 ps, T 298.8 K
+2: 210 ps, T 314.0 K
+2: 220 ps, T 284.4 K
+2: 230 ps, T 303.3 K
+2: 240 ps, T 288.0 K
+2: 250 ps, T 291.7 K
+2: 260 ps, T 293.0 K
+2: 270 ps, T 294.0 K
+2: 280 ps, T 299.0 K
+2: 290 ps, T 296.6 K
+2: 300 ps, T 298.5 K
+2: 310 ps, T 296.6 K
+2: 320 ps, T 305.7 K
+2: 330 ps, T 294.6 K
+2: 340 ps, T 298.5 K
+2: 350 ps, T 298.8 K
+2: 360 ps, T 287.4 K
+2: 370 ps, T 318.5 K
+2: 380 ps, T 300.3 K
+2: 390 ps, T 300.3 K
+2: 400 ps, T 296.9 K
+2 {"k": 2, "finite": true, "ms_per_fs": 112.91144348191746, "T_mean": 298.0669875327116, "D_O_A2_per_ps": 0.20097806621381598}

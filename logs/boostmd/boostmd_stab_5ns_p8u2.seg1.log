@@ -1,0 +1,65 @@
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Using MACE-OFF23 MODEL for MACECalculator with $HOME/.cache/mace/MACE-OFF23_medium.model
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/calculators/mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+WARNING:root:Default dtype float32 does not match model dtype float64, converting models to float32.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/modules/models.py:86: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  "atomic_numbers", torch.tensor(atomic_numbers, dtype=torch.int64)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$HOME/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$HOME/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+100 ps: T 324.2 T_mid 332.0 K, strain 0.136, 14.88 ms/step
+200 ps: T 320.2 T_mid 328.4 K, strain 0.136, 15.02 ms/step
+300 ps: T 317.8 T_mid 325.8 K, strain 0.136, 15.14 ms/step
+400 ps: T 316.8 T_mid 324.4 K, strain 0.136, 15.24 ms/step
+500 ps: T 317.3 T_mid 324.8 K, strain 0.136, 15.29 ms/step
+600 ps: T 315.9 T_mid 323.6 K, strain 0.136, 15.25 ms/step
+700 ps: T 316.0 T_mid 323.5 K, strain 0.136, 15.19 ms/step
+800 ps: T 316.4 T_mid 323.8 K, strain 0.136, 15.15 ms/step
+900 ps: T 315.8 T_mid 323.2 K, strain 0.136, 15.14 ms/step
+1000 ps: T 314.5 T_mid 321.9 K, strain 0.136, 15.13 ms/step
+1100 ps: T 314.4 T_mid 321.8 K, strain 0.136, 15.10 ms/step
+1200 ps: T 314.3 T_mid 321.6 K, strain 0.136, 15.08 ms/step
+1300 ps: T 314.0 T_mid 321.6 K, strain 0.136, 15.06 ms/step
+1400 ps: T 314.3 T_mid 321.8 K, strain 0.136, 15.07 ms/step
+1500 ps: T 314.3 T_mid 321.6 K, strain 0.136, 15.06 ms/step
+1600 ps: T 314.0 T_mid 321.3 K, strain 0.136, 15.05 ms/step
+1700 ps: T 313.9 T_mid 321.3 K, strain 0.136, 15.04 ms/step
+1800 ps: T 313.5 T_mid 320.8 K, strain 0.136, 15.03 ms/step
+1900 ps: T 313.6 T_mid 321.0 K, strain 0.136, 15.02 ms/step
+2000 ps: T 313.4 T_mid 320.8 K, strain 0.136, 15.03 ms/step
+2100 ps: T 313.6 T_mid 321.0 K, strain 0.136, 15.04 ms/step
+2200 ps: T 313.9 T_mid 321.3 K, strain 0.136, 15.04 ms/step
+2300 ps: T 313.7 T_mid 321.1 K, strain 0.136, 15.06 ms/step
+2400 ps: T 313.9 T_mid 321.3 K, strain 0.136, 15.07 ms/step
+2500 ps: T 313.8 T_mid 321.2 K, strain 0.136, 15.08 ms/step
+2600 ps: T 314.3 T_mid 321.8 K, strain 0.136, 15.07 ms/step
+2700 ps: T 313.8 T_mid 321.2 K, strain 0.136, 15.08 ms/step
+2800 ps: T 313.7 T_mid 321.1 K, strain 0.136, 15.07 ms/step
+2900 ps: T 313.6 T_mid 321.0 K, strain 0.136, 15.06 ms/step
+3000 ps: T 313.7 T_mid 321.2 K, strain 0.136, 15.05 ms/step
+3100 ps: T 314.0 T_mid 321.5 K, strain 0.136, 15.03 ms/step
+3200 ps: T 313.9 T_mid 321.4 K, strain 0.136, 15.01 ms/step
+3300 ps: T 314.0 T_mid 321.5 K, strain 0.136, 15.00 ms/step
+3400 ps: T 314.0 T_mid 321.5 K, strain 0.136, 14.99 ms/step
+3500 ps: T 313.9 T_mid 321.4 K, strain 0.136, 14.98 ms/step
+3600 ps: T 313.8 T_mid 321.3 K, strain 0.136, 14.97 ms/step

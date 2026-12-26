@@ -1,0 +1,9 @@
+step 5000: T 301.0 K, T_mid 305.6 K, rewinds 0
+step 10000: T 300.5 K, T_mid 305.1 K, rewinds 0
+step 15000: T 301.1 K, T_mid 305.6 K, rewinds 0
+step 20000: T 300.6 K, T_mid 305.1 K, rewinds 0
+step 25000: T 300.0 K, T_mid 304.5 K, rewinds 0
+step 30000: T 300.2 K, T_mid 304.8 K, rewinds 0
+step 35000: T 300.2 K, T_mid 304.6 K, rewinds 0
+step 40000: T 299.1 K, T_mid 303.6 K, rewinds 0
+ncmo_nc2o_huge_1.2-6: 4.16 ns/day (20.768 ms/fs), T 300.3 K, D_O 1.93, rewinds 0

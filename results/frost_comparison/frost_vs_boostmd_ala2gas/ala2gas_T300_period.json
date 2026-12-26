@@ -1,0 +1,8 @@
+{
+ "fastest_period_fs": 8.966366820940275,
+ "quantile": 0.99,
+ "frames": "data/results/e13/frames_ala2gas_T300_pernve.npz",
+ "arm": "teacher",
+ "cap_0p22_fs": 1.9726007006068604,
+ "cap_0p45_fs": 4.034865069423124
+}

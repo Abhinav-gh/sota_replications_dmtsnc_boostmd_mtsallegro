@@ -1,0 +1,19 @@
+{
+ "pairs": 67320,
+ "molecules": 68,
+ "boost": {
+  "E_rmse_meV_atom": 1.7904463405790987,
+  "F_rmse_meV_A": 66.11872031190103
+ },
+ "xsplus": {
+  "E_rmse_meV_atom": 2.425519591072085,
+  "F_rmse_meV_A": 122.5295673467825
+ },
+ "V1": {
+  "force_ratio_boost_over_xsplus": 0.5396144109835318,
+  "theirs": 0.6218001651527663,
+  "pass": true
+ },
+ "run_tag": "_p8u2",
+ "ckpt": "best"
+}

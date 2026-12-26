@@ -1,0 +1,31 @@
+{
+ "competitor": "BoostMD's schedule on Cu 500 atoms, our kernels (T3) -- A100 copy (sota-md)",
+ "tier": "T3",
+ "nominal": 4.524886877828054,
+ "range": [
+  3.03951367781155,
+  12.970168612191959
+ ],
+ "competitor_favourable": 12.970168612191959,
+ "ours": [
+  10.17,
+  10.31,
+  11.12
+ ],
+ "verdict": "win (nominal)",
+ "one_at_a_time": {
+  "c_ratio": [
+   4.524886877828054,
+   7.74593338497289
+  ],
+  "N": [
+   3.095975232198142,
+   5.882352941176471
+  ],
+  "o": [
+   4.464285714285714,
+   4.566210045662101
+  ]
+ },
+ "notes": "Reference every N steps, a cheap model reading cached features in between, no residual correction. c_ratio: their 8.4x per evaluation (1/8.4 = 0.119) nominal; low end = our fastest student on our kernels (0.024), favourable to them. N: their reported N = 10; 20 is beyond what they validate, included as their favourable bound. Their fidelity at N = 20 is assumed, which favours them. A100 copy: c_ratio low end = our fastest student on our A100 kernels, 0.2633 ms compiled-graph descriptor student (student_cost_cu500_T300_a100c_sotamd.json) over 9.7101 ms edge-force GraphedTeacher (teacher_profile_a100c_sotamd.json) = 0.0271 (A6000: 0.024); their nominal and high ends unchanged (their own reported ratios). Originals kept."
+}

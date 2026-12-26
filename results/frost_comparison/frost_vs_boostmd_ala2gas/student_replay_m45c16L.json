@@ -1,0 +1,460 @@
+{
+  "runs": {
+    "ala2gas_T300": {
+      "n_atoms": 1408,
+      "temperature_K": 300.0,
+      "config": {
+        "tag": "m45c16L",
+        "student": "mace",
+        "cutoff": 4.5,
+        "channels": 16,
+        "mix": 16,
+        "hidden": 64,
+        "lmax": 2,
+        "body4": false,
+        "max_ell": 2,
+        "layers": 2,
+        "correlation": 3,
+        "num_bessel": 8,
+        "student_backend": "cueq",
+        "teacher_cueq": false,
+        "label_stride": 4,
+        "train_steps": 2000,
+        "iters": 15000,
+        "batch": 4,
+        "lr": 0.005,
+        "w_dforce": 1.0,
+        "w_denergy": 10.0,
+        "max_gap": 0,
+        "spread_labels": false,
+        "ring_stride": 0,
+        "ring_batch": 4,
+        "species_balance": false,
+        "starts": "4000,7000,9000",
+        "window": 32,
+        "seed": 0,
+        "teacher_ext": ""
+      },
+      "student": {
+        "kind": "mace",
+        "species": [
+          1,
+          6,
+          7,
+          8
+        ],
+        "cutoff": 4.5,
+        "channels": 16,
+        "vector_channels": 16,
+        "max_ell": 2,
+        "layers": 2,
+        "correlation": 3,
+        "mean_neighbours": 13.585144886363636,
+        "backend": "cueq",
+        "num_bessel": 8
+      },
+      "n_params": 19936,
+      "student_edges_per_atom": 13.585144886363636,
+      "teacher_calls": 500,
+      "label_seconds": 71.53599456802476,
+      "train_seconds": 1026.6946536260075,
+      "train_log": [
+        {
+          "iter": 0,
+          "loss": 7047572.5,
+          "force_rmse_meV_per_A": 1539.7175065576153,
+          "dforce_rmse_meV_per_A": 2162.453236488595,
+          "denergy_rms_meV": 299.879227806014
+        },
+        {
+          "iter": 500,
+          "loss": 43683.32421875,
+          "force_rmse_meV_per_A": 178.8389201907683,
+          "dforce_rmse_meV_per_A": 106.41793713350208,
+          "denergy_rms_meV": 229.8394395414982
+        },
+        {
+          "iter": 1000,
+          "loss": 23247.96875,
+          "force_rmse_meV_per_A": 129.35786420334097,
+          "dforce_rmse_meV_per_A": 79.74899587925857,
+          "denergy_rms_meV": 147.54313665112167
+        },
+        {
+          "iter": 1500,
+          "loss": 24545.92578125,
+          "force_rmse_meV_per_A": 138.52587472652897,
+          "dforce_rmse_meV_per_A": 69.55896919386097,
+          "denergy_rms_meV": 270.07909721042836
+        },
+        {
+          "iter": 2000,
+          "loss": 14905.056640625,
+          "force_rmse_meV_per_A": 103.11748552167329,
+          "dforce_rmse_meV_per_A": 63.86696148660315,
+          "denergy_rms_meV": 164.78332941865472
+        },
+        {
+          "iter": 2500,
+          "loss": 13239.8447265625,
+          "force_rmse_meV_per_A": 95.6197557794021,
+          "dforce_rmse_meV_per_A": 60.586138478873615,
+          "denergy_rms_meV": 244.91733000168904
+        },
+        {
+          "iter": 3000,
+          "loss": 11849.5654296875,
+          "force_rmse_meV_per_A": 92.294492996603,
+          "dforce_rmse_meV_per_A": 56.583529412553,
+          "denergy_rms_meV": 135.08225440116686
+        },
+        {
+          "iter": 3500,
+          "loss": 10576.7158203125,
+          "force_rmse_meV_per_A": 87.23555183470928,
+          "dforce_rmse_meV_per_A": 53.647786169957655,
+          "denergy_rms_meV": 111.68389480313819
+        },
+        {
+          "iter": 4000,
+          "loss": 10083.521484375,
+          "force_rmse_meV_per_A": 85.22552228316057,
+          "dforce_rmse_meV_per_A": 51.93930502278597,
+          "denergy_rms_meV": 131.29960465150162
+        },
+        {
+          "iter": 4500,
+          "loss": 8990.375,
+          "force_rmse_meV_per_A": 78.69766676278434,
+          "dforce_rmse_meV_per_A": 50.183513326247144,
+          "denergy_rms_meV": 198.08159397352836
+        },
+        {
+          "iter": 5000,
+          "loss": 8153.61865234375,
+          "force_rmse_meV_per_A": 74.44893252886504,
+          "dforce_rmse_meV_per_A": 48.28908714709774,
+          "denergy_rms_meV": 198.24928697263013
+        },
+        {
+          "iter": 5500,
+          "loss": 8272.7236328125,
+          "force_rmse_meV_per_A": 76.98465565962641,
+          "dforce_rmse_meV_per_A": 47.37963780069451,
+          "denergy_rms_meV": 119.40204056061631
+        },
+        {
+          "iter": 6000,
+          "loss": 6813.17578125,
+          "force_rmse_meV_per_A": 68.44237282880759,
+          "dforce_rmse_meV_per_A": 46.022259177964635,
+          "denergy_rms_meV": 38.939378622668485
+        },
+        {
+          "iter": 6500,
+          "loss": 7254.89794921875,
+          "force_rmse_meV_per_A": 71.69679674896571,
+          "dforce_rmse_meV_per_A": 44.952169133042126,
+          "denergy_rms_meV": 114.90365253217313
+        },
+        {
+          "iter": 7000,
+          "loss": 6207.33056640625,
+          "force_rmse_meV_per_A": 64.06521716798633,
+          "dforce_rmse_meV_per_A": 43.60505285819093,
+          "denergy_rms_meV": 168.4699665776422
+        },
+        {
+          "iter": 7500,
+          "loss": 6600.0380859375,
+          "force_rmse_meV_per_A": 68.39369674104661,
+          "dforce_rmse_meV_per_A": 42.963827843078505,
+          "denergy_rms_meV": 103.75026914262907
+        },
+        {
+          "iter": 8000,
+          "loss": 5674.2451171875,
+          "force_rmse_meV_per_A": 62.3510686493724,
+          "dforce_rmse_meV_per_A": 41.53698846970989,
+          "denergy_rms_meV": 92.87900901140907
+        },
+        {
+          "iter": 8500,
+          "loss": 5717.3359375,
+          "force_rmse_meV_per_A": 61.31324461194131,
+          "dforce_rmse_meV_per_A": 42.72264464232493,
+          "denergy_rms_meV": 136.74036257745004
+        },
+        {
+          "iter": 9000,
+          "loss": 5506.55859375,
+          "force_rmse_meV_per_A": 59.67427659477218,
+          "dforce_rmse_meV_per_A": 41.52025872710363,
+          "denergy_rms_meV": 176.6417970438781
+        },
+        {
+          "iter": 9500,
+          "loss": 5140.8779296875,
+          "force_rmse_meV_per_A": 58.9747198223527,
+          "dforce_rmse_meV_per_A": 40.1751490667933,
+          "denergy_rms_meV": 82.90699981108821
+        },
+        {
+          "iter": 10000,
+          "loss": 5500.93017578125,
+          "force_rmse_meV_per_A": 61.207566615064025,
+          "dforce_rmse_meV_per_A": 40.614205296607736,
+          "denergy_rms_meV": 121.61849208565077
+        },
+        {
+          "iter": 10500,
+          "loss": 5339.544921875,
+          "force_rmse_meV_per_A": 57.59884718695006,
+          "dforce_rmse_meV_per_A": 40.73537889537791,
+          "denergy_rms_meV": 225.93499631219981
+        },
+        {
+          "iter": 11000,
+          "loss": 4809.91455078125,
+          "force_rmse_meV_per_A": 55.89194417649224,
+          "dforce_rmse_meV_per_A": 38.67367735698921,
+          "denergy_rms_meV": 163.71184998105284
+        },
+        {
+          "iter": 11500,
+          "loss": 4740.25830078125,
+          "force_rmse_meV_per_A": 56.44252858619221,
+          "dforce_rmse_meV_per_A": 38.98485721144654,
+          "denergy_rms_meV": 69.87846090245336
+        },
+        {
+          "iter": 12000,
+          "loss": 4597.60009765625,
+          "force_rmse_meV_per_A": 55.36555321155813,
+          "dforce_rmse_meV_per_A": 38.8329756778952,
+          "denergy_rms_meV": 58.43936980004963
+        },
+        {
+          "iter": 12500,
+          "loss": 4349.587890625,
+          "force_rmse_meV_per_A": 53.32169240430554,
+          "dforce_rmse_meV_per_A": 37.38352190418845,
+          "denergy_rms_meV": 123.80286414264363
+        },
+        {
+          "iter": 13000,
+          "loss": 4369.99755859375,
+          "force_rmse_meV_per_A": 53.836673849448346,
+          "dforce_rmse_meV_per_A": 37.61515684420394,
+          "denergy_rms_meV": 89.35732622727853
+        },
+        {
+          "iter": 13500,
+          "loss": 4356.91162109375,
+          "force_rmse_meV_per_A": 53.08276584068388,
+          "dforce_rmse_meV_per_A": 37.016307639336475,
+          "denergy_rms_meV": 154.22231268047963
+        },
+        {
+          "iter": 14000,
+          "loss": 4197.98291015625,
+          "force_rmse_meV_per_A": 53.13782014429553,
+          "dforce_rmse_meV_per_A": 36.976975984113245,
+          "denergy_rms_meV": 31.523874227341878
+        },
+        {
+          "iter": 14500,
+          "loss": 4284.748046875,
+          "force_rmse_meV_per_A": 53.40861106907879,
+          "dforce_rmse_meV_per_A": 37.0281281648239,
+          "denergy_rms_meV": 92.8169414446556
+        },
+        {
+          "iter": 14999,
+          "loss": 4436.6142578125,
+          "force_rmse_meV_per_A": 53.229144243309044,
+          "dforce_rmse_meV_per_A": 36.88342064871424,
+          "denergy_rms_meV": 184.92792290490334
+        }
+      ],
+      "teacher_force_rms": 1.5125104739332798,
+      "drift_F_teacher": {
+        "1": 0.6675923181159754,
+        "2": 1.2736604716159396,
+        "4": 2.1297207731916727,
+        "8": 2.2728814361461223,
+        "16": 2.560464795895194,
+        "32": 1.989372069380135
+      },
+      "frost_student": {
+        "level": 0.0541706640070973,
+        "drift_R": {
+          "1": 0.011460148240178984,
+          "2": 0.0216942529435286,
+          "4": 0.037351314135289644,
+          "8": 0.05414198821562206,
+          "16": 0.0657752969797542,
+          "32": 0.06903459706904362
+        },
+        "hold_R": {
+          "1": 0.011460148240178984,
+          "2": 0.01734900009315633,
+          "4": 0.02700230819545821,
+          "8": 0.03964500328624417,
+          "16": 0.052337892864870304,
+          "32": 0.059570333207402903
+        },
+        "lin_R": {
+          "1": 0.007401870114592623,
+          "2": 0.016972880497218738,
+          "4": 0.03491091344650854,
+          "8": 0.05710358035513163,
+          "16": 0.0778571359553671,
+          "32": null
+        },
+        "lag1_R": {
+          "1": 0.018989620804576498,
+          "2": 0.04336354096382224,
+          "4": 0.08143610073648769,
+          "8": 0.12441904555708985,
+          "16": null,
+          "32": null
+        },
+        "energy": {
+          "1": {
+            "sd_eV": 0.12502737493049074,
+            "sd_per_sqrtN_meV": 3.331990737405264,
+            "sigma_kT": 4.8362747936505315,
+            "acceptance_proxy": 0.015600185061020094,
+            "n_atoms_for_acceptance_0p6": 66.50721906372614
+          },
+          "2": {
+            "sd_eV": 0.12349268173159257,
+            "sd_per_sqrtN_meV": 3.2910910262313675,
+            "sigma_kT": 4.776910210190753,
+            "acceptance_proxy": 0.01691937537275358,
+            "n_atoms_for_acceptance_0p6": 68.17051435323351
+          },
+          "4": {
+            "sd_eV": 0.126864437211791,
+            "sd_per_sqrtN_meV": 3.38094861170065,
+            "sigma_kT": 4.907335535430946,
+            "acceptance_proxy": 0.014140756037511571,
+            "n_atoms_for_acceptance_0p6": 64.59504719255983
+          },
+          "8": {
+            "sd_eV": 0.13726165414498281,
+            "sd_per_sqrtN_meV": 3.6580353739832976,
+            "sigma_kT": 5.309517843154094,
+            "acceptance_proxy": 0.007936510565811718,
+            "n_atoms_for_acceptance_0p6": 55.17985535645437
+          },
+          "16": {
+            "sd_eV": 0.11449493116161784,
+            "sd_per_sqrtN_meV": 3.0513001678429035,
+            "sigma_kT": 4.428861678376691,
+            "acceptance_proxy": 0.026799155414663385,
+            "n_atoms_for_acceptance_0p6": 79.30608180174971
+          },
+          "32": {
+            "sd_eV": 0.1455714735802382,
+            "sd_per_sqrtN_meV": 3.879492806031075,
+            "sigma_kT": 5.630956010570276,
+            "acceptance_proxy": 0.004870473072339503,
+            "n_atoms_for_acceptance_0p6": 49.059877306909726
+          }
+        }
+      },
+      "mp0_small": {
+        "level": 0.039315615860412795,
+        "drift_R": {
+          "1": 0.007448336398782676,
+          "2": 0.014235960289315536,
+          "4": 0.024869116799127254,
+          "8": 0.036680477679770514,
+          "16": 0.043790327670840734,
+          "32": 0.04606904019352341
+        },
+        "hold_R": {
+          "1": 0.007448336398782676,
+          "2": 0.011360904023632974,
+          "4": 0.01787854576549389,
+          "8": 0.026629169884502753,
+          "16": 0.03528364352118921,
+          "32": 0.0393076322127491
+        },
+        "lin_R": {
+          "1": 0.0043750879128387305,
+          "2": 0.010614596300389361,
+          "4": 0.022643999750078008,
+          "8": 0.038507800196345476,
+          "16": 0.05305450673198991,
+          "32": null
+        },
+        "lag1_R": {
+          "1": 0.011672395039978687,
+          "2": 0.027753796498037546,
+          "4": 0.05389301225162055,
+          "8": 0.08568810121060257,
+          "16": null,
+          "32": null
+        },
+        "energy": {
+          "1": {
+            "sd_eV": 0.16705277541635025,
+            "sd_per_sqrtN_meV": 4.4519714234948475,
+            "sigma_kT": 6.461889865356439,
+            "acceptance_proxy": 0.0012338170795576015,
+            "n_atoms_for_acceptance_0p6": 37.253889622039665
+          },
+          "2": {
+            "sd_eV": 0.1677067141475557,
+            "sd_per_sqrtN_meV": 4.469398949238057,
+            "sigma_kT": 6.487185344879056,
+            "acceptance_proxy": 0.0011803240698920797,
+            "n_atoms_for_acceptance_0p6": 36.96392789293591
+          },
+          "4": {
+            "sd_eV": 0.15942450007678388,
+            "sd_per_sqrtN_meV": 4.248677202625674,
+            "sigma_kT": 6.1668150006375635,
+            "acceptance_proxy": 0.0020464471828318424,
+            "n_atoms_for_acceptance_0p6": 40.90429263096249
+          },
+          "8": {
+            "sd_eV": 0.1591950236519834,
+            "sd_per_sqrtN_meV": 4.242561635356401,
+            "sigma_kT": 6.157938456203861,
+            "acceptance_proxy": 0.0020771813566788787,
+            "n_atoms_for_acceptance_0p6": 41.022303054818636
+          },
+          "16": {
+            "sd_eV": 0.13939378624319718,
+            "sd_per_sqrtN_meV": 3.7148568853213093,
+            "sigma_kT": 5.391992395059707,
+            "acceptance_proxy": 0.007017846780810193,
+            "n_atoms_for_acceptance_0p6": 53.50473100636974
+          },
+          "32": {
+            "sd_eV": 0.20623947784607635,
+            "sd_per_sqrtN_meV": 5.496300552198815,
+            "sigma_kT": 7.9776991936138,
+            "acceptance_proxy": 6.63944995687904e-05,
+            "n_atoms_for_acceptance_0p6": 24.441925349919202
+          }
+        }
+      },
+      "timing": {
+        "teacher_e3nn_force_ms": 116.46971130371094,
+        "teacher_e3nn_energy_ms": 51.10443115234375,
+        "teacher_cueq_force_ms": 41.006256103515625,
+        "teacher_cueq_energy_ms": 16.554015159606934,
+        "student_eager_ms": 27.097999572753906,
+        "student_graph_ms": 1.7155359983444214,
+        "graph_vs_eager_max_abs_eV_per_A": 2.6226043701171875e-06
+      },
+      "c_S_vs_e3nn": 0.01472946038194362,
+      "c_S_vs_cueq": 0.041835957762487413
+    }
+  }
+}

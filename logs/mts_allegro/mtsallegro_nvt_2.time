@@ -1,0 +1,2 @@
+gpu=7 env=nequip wall_s=45183 rc=0
+cmd=python experiments/e14_baselines/mts_allegro.py nvt --arms 2 --ps 400 --tag nvt400_g7

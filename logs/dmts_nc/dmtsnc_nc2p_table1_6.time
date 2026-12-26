@@ -1,0 +1,2 @@
+gpu=0 env=fennol wall_s=409 rc=0
+cmd=python experiments/e14_baselines/dmts_nc.py md --teacher third_party/fennol-pmc/fennix-bio1M.fnx --student data/baselines/dmts_nc/student_nc2_paper/best_model.fnx --hmr 3 --sts-after-rewind-ps 2 --rewind-save-ps 1 --box data/baselines/dmts/waterbig.xyz --cell 36.342 --dt 1.625 --k 4 --ps 100 --tag nc_nc2p_big_1.625-6.5

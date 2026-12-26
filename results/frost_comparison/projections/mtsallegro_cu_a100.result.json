@@ -1,0 +1,31 @@
+{
+ "competitor": "MTS-Allegro's schedule (small model every inner step, large every N), our kernels (T3) -- A100 copy (sota-md)",
+ "tier": "T3",
+ "nominal": 2.564102564102564,
+ "range": [
+  1.379310344827586,
+  6.574621959237343
+ ],
+ "competitor_favourable": 6.574621959237343,
+ "ours": [
+  10.17,
+  10.31,
+  11.12
+ ],
+ "verdict": "win (robust)",
+ "one_at_a_time": {
+  "c_ratio": [
+   2.1978021978021975,
+   3.544842254519674
+  ],
+  "N": [
+   1.5503875968992247,
+   3.8095238095238093
+  ],
+  "o": [
+   2.5157232704402515,
+   2.5974025974025974
+  ]
+ },
+ "notes": "Their 2.6x at N = 4 (192 water atoms, V100) implies c_ratio + 1/4 = 1/2.6, c_ratio ~ 0.135 with overhead. N = 4 is their largest energy-conserving interval; N = 8 drifts 0.18 meV/atom/ps (9 meV/atom over 50 ps, fails G3) and is kept only as their favourable bound. A100 copy: c_ratio low end = our fastest student on our A100 kernels, 0.2633 ms compiled-graph descriptor student (student_cost_cu500_T300_a100c_sotamd.json) over 9.7101 ms edge-force GraphedTeacher (teacher_profile_a100c_sotamd.json) = 0.0271 (A6000: 0.024); their nominal and high ends unchanged (their own reported ratios). Originals kept."
+}

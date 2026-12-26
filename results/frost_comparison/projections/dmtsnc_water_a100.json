@@ -1,0 +1,9 @@
+{
+  "competitor": "DMTS-NC, MACE-OFF23 small, 648-atom water, anchored to our hardware: one A100-SXM4-40GB, the same GPU class as theirs (T4)",
+  "tier": "T4",
+  "expression": "reported * ours_sts / their_sts",
+  "params": {"reported": [37.59, 37.59, 37.59], "ours_sts": [14.95, 15.03, 15.11], "their_sts": [7.40, 7.40, 7.40]},
+  "higher_is_better": true,
+  "ours": {"value": 15.30, "low": 15.30, "high": 15.40, "label": "Frost certified on the A100: refuses water (never lose runs the teacher), ns/day; 50 ps md_water arms with the f45c16 and s35c16e1 students"},
+  "notes": "Re-anchored copy of dmtsnc_water.json (original kept). Anchor: the same plain MACE-OFF23 small on the same 648-atom box, 1 fs, theirs 7.40 ns/day (A100, Tinker-HP), ours 15.03 ns/day on one A100 (cuEquivariance + CUDA graph + edge forces, 5.748 ms/fs; timing windows 5.718 / 5.777 ms/fs give the range; data/results/e13/md_water216off_T300_anchor_edge.json). Without edge forces (the stack of the A6000 anchor, 11.31 ms/fs there) the A100 reads 10.73 ms/fs = 8.05 ns/day (md_water216off_T300_anchor_noedge.json). Assumes their speedup ratio transfers to our stack. Frost's certificate refuses water at every k with both students; the DMTS schedule in our stack reaches 2.30x (f45c16) and 1.60x (s35c16e1) uncertified and fails the spectrum gate."
+}

@@ -1,0 +1,2 @@
+gpu=1 env=fennol wall_s=560 rc=0
+cmd=python experiments/e14_baselines/dmts_nc.py md --teacher third_party/fennol-pmc/fennix-bio1M.fnx --student data/baselines/dmts_nc/student_nc2_ours/best_model.fnx --hmr 3 --sts-after-rewind-ps 2 --rewind-save-ps 1 --box data/baselines/dmts/dhfr2.xyz --cell 62.23 --dt 1 --k 5 --ps 20 --sample-fs 1000 --tag nc_nc2o_dhfr_1-5

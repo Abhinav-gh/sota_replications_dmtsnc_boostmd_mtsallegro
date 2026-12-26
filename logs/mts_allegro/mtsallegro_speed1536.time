@@ -1,0 +1,2 @@
+gpu=0 env=nequip wall_s=26804 rc=0
+cmd=python experiments/e14_baselines/mts_allegro.py md --their-start --tile 2 --arms allegro,2,4,6,8 --ps 10 --tag speed1536

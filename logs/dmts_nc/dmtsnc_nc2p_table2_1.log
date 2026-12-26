@@ -1,0 +1,5 @@
+step 5000: T 300.9 K, T_mid 303.5 K, rewinds 0
+step 10000: T 301.3 K, T_mid 304.0 K, rewinds 0
+step 15000: T 300.9 K, T_mid 303.7 K, rewinds 0
+step 20000: T 300.7 K, T_mid 303.5 K, rewinds 0
+nc_nc2p_dhfr_1-5: 6.75 ns/day (12.808 ms/fs), T 300.7 K, D_O 1.39, rewinds 0

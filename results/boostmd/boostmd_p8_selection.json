@@ -1,0 +1,63 @@
+{
+ "rule": "min val E RMSE at best.pt among stage-two runs with val F RMSE <= 1.05 x their stage one",
+ "runs": {
+  "_p8u2": {
+   "epoch": 52,
+   "val_loss": 0.5398071773052215,
+   "E_rmse_meV_atom": 1.7728488430903349,
+   "F_rmse_meV_A": 66.75929631073905,
+   "lr": 1.25e-05,
+   "s": 62.500680446624756,
+   "epochs": 59,
+   "stage_one": {
+    "epoch": 196,
+    "val_loss": 0.04251176619529724,
+    "E_rmse_meV_atom": 4.525663401577463,
+    "F_rmse_meV_A": 65.19800475472765,
+    "lr": 1.953125e-05,
+    "s": 59.93576693534851,
+    "epochs": 200
+   },
+   "eligible": true
+  },
+  "_p8s2": {
+   "epoch": 59,
+   "val_loss": 0.6680452823638916,
+   "E_rmse_meV_atom": 2.074188974523116,
+   "F_rmse_meV_A": 73.4281335811533,
+   "lr": 1.25e-05,
+   "s": 58.687724113464355,
+   "epochs": 66,
+   "stage_one": {
+    "epoch": 198,
+    "val_loss": 0.051566666036844254,
+    "E_rmse_meV_atom": 4.187244279883918,
+    "F_rmse_meV_A": 71.81253418145032,
+    "lr": 7.8125e-05,
+    "s": 60.15635633468628,
+    "epochs": 200
+   },
+   "eligible": true
+  },
+  "_p8x2": {
+   "epoch": 59,
+   "val_loss": 0.5853462824821473,
+   "E_rmse_meV_atom": 1.9636671280409135,
+   "F_rmse_meV_A": 68.54132152104101,
+   "lr": 1.25e-05,
+   "s": 57.7320442199707,
+   "epochs": 66,
+   "stage_one": {
+    "epoch": 197,
+    "val_loss": 0.04454560440778732,
+    "E_rmse_meV_atom": 4.368884521753047,
+    "F_rmse_meV_A": 66.73835092477452,
+    "lr": 7.8125e-05,
+    "s": 58.92030119895935,
+    "epochs": 200
+   },
+   "eligible": true
+  }
+ },
+ "chosen": "_p8u2"
+}

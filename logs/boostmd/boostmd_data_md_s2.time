@@ -1,0 +1,2 @@
+gpu=4 env=mace wall_s=932 rc=0
+cmd=python experiments/e14_baselines/boostmd.py md --shard 2/6

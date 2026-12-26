@@ -1,0 +1,16 @@
+step 4000: T 322.2 K, T_mid 333.2 K, rewinds 0
+step 8000: T 319.6 K, T_mid 330.2 K, rewinds 0
+step 12000: T 321.1 K, T_mid 332.1 K, rewinds 0
+step 16000: T 322.4 K, T_mid 333.0 K, rewinds 0
+step 20000: T 318.2 K, T_mid 328.9 K, rewinds 0
+step 24000: T 318.7 K, T_mid 329.2 K, rewinds 0
+step 28000: T 317.7 K, T_mid 328.7 K, rewinds 0
+step 32000: T 317.5 K, T_mid 328.3 K, rewinds 0
+step 36000: T 318.6 K, T_mid 329.2 K, rewinds 0
+step 40000: T 322.5 K, T_mid 333.7 K, rewinds 0
+step 44000: T 321.4 K, T_mid 332.3 K, rewinds 0
+step 48000: T 319.3 K, T_mid 329.8 K, rewinds 0
+step 52000: T 320.8 K, T_mid 331.6 K, rewinds 0
+step 56000: T 319.8 K, T_mid 330.7 K, rewinds 0
+step 60000: T 320.9 K, T_mid 331.6 K, rewinds 0
+nc_nc2o_big_1.625-6.5: 32.96 ns/day (2.622 ms/fs), T 320.0 K, D_O 1.78, rewinds 0

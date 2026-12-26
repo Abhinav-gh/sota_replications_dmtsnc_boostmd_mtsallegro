@@ -1,0 +1,2 @@
+gpu=7 env=mace wall_s=1164 rc=0
+cmd=env TAG=vsboost bash scripts/boost_pipeline.sh student_mace

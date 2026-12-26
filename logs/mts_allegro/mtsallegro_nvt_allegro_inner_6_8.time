@@ -1,0 +1,2 @@
+gpu=1 env=nequip wall_s=100064 rc=0
+cmd=bash -c python experiments/e14_baselines/mts_allegro.py md --equil-only && python experiments/e14_baselines/mts_allegro.py nvt --arms allegro,inner --ps 400   --tag nvt400_g1 && python experiments/e14_baselines/mts_allegro.py nvt --arms 6,8 --ps 400 --tag nvt400_g1b

@@ -1,0 +1,2 @@
+gpu=4 env=mace wall_s=2700 rc=0
+cmd=env TAG=vsboost bash scripts/boost_pipeline.sh score

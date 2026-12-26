@@ -1,0 +1,2 @@
+gpu=2 env=fennol wall_s=5314 rc=0
+cmd=env XLA_PYTHON_CLIENT_ALLOCATOR=platform python experiments/e14_baselines/dmts_nc.py md --teacher third_party/fennol-pmc/mace_off_small.fnx --student data/baselines/dmts_nc/student_nc2_mo_paper/best_model.fnx --hmr 3 --sts-after-rewind-ps 2 --rewind-save-ps 1 --box data/baselines/dmts/dhfr2.xyz --cell 62.23 --dt 1.25 --k 4 --ps 20 --sample-fs 1000 --tag ncmo_nc2p_dhfr_1.25-5 --teacher-skin 1.0 --student-skin 1.0

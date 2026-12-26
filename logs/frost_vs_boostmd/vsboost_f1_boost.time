@@ -1,0 +1,2 @@
+gpu=4 env=mace wall_s=927 rc=0
+cmd=env TAG=vsboost RUN_TAG=_p8u2 bash scripts/boost_pipeline.sh boost 10

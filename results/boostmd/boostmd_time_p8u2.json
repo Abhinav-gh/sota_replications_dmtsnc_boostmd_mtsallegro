@@ -1,0 +1,11 @@
+{
+ "atoms": 3375,
+ "mace_off_m_cueq": 38.671200899989344,
+ "mace_off_m_e3nn": 178.54639714001678,
+ "boost": 22.732882609707303,
+ "xsplus": 31.242309720255435,
+ "boost_speedup_vs_cueq": 1.7011129456796703,
+ "boost_speedup_vs_e3nn": 7.85410280805192,
+ "xsplus_speedup_vs_cueq": 1.2377830335289683,
+ "xsplus_speedup_vs_e3nn": 5.714891080036224
+}

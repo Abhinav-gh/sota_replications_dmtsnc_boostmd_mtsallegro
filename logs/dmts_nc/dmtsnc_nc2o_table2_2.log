@@ -1,0 +1,5 @@
+step 4000: T 304.7 K, T_mid 310.6 K, rewinds 0
+step 8000: T 304.4 K, T_mid 310.1 K, rewinds 0
+step 12000: T 304.4 K, T_mid 310.3 K, rewinds 0
+step 16000: T 304.5 K, T_mid 310.4 K, rewinds 0
+nc_nc2o_dhfr_1.25-5: 5.50 ns/day (15.712 ms/fs), T 304.6 K, D_O 1.31, rewinds 0

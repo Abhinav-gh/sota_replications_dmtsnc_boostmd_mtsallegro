@@ -1,0 +1,30 @@
+{
+ "competitor": "MTS-Allegro's schedule (small model every inner step, large every N), our kernels (T3) -- A100 copy (sota-md)",
+ "tier": "T3",
+ "expression": "1 / (c_ratio + (1 + o) / N)",
+ "params": {
+  "c_ratio": [
+   0.0271,
+   0.135,
+   0.2
+  ],
+  "N": [
+   2,
+   4,
+   8
+  ],
+  "o": [
+   0.0,
+   0.02,
+   0.05
+  ]
+ },
+ "higher_is_better": true,
+ "ours": {
+  "value": 10.31,
+  "low": 10.17,
+  "high": 11.12,
+  "label": "Frost Cu 500 on one A100: certified adaptive 10.31x and fixed k = 24 10.17x over 50 ps NVE (md-g1, md_cu500_T300_rt50_g1.json, teacher windows 9.87 / 9.86 ms/fs); fixed k = 24 11.12x over 4 ps in the sota-md MACE-NEP job (md_cu500_T300_a100c_sotamd_nep500.json)"
+ },
+ "notes": "Their 2.6x at N = 4 (192 water atoms, V100) implies c_ratio + 1/4 = 1/2.6, c_ratio ~ 0.135 with overhead. N = 4 is their largest energy-conserving interval; N = 8 drifts 0.18 meV/atom/ps (9 meV/atom over 50 ps, fails G3) and is kept only as their favourable bound. A100 copy: c_ratio low end = our fastest student on our A100 kernels, 0.2633 ms compiled-graph descriptor student (student_cost_cu500_T300_a100c_sotamd.json) over 9.7101 ms edge-force GraphedTeacher (teacher_profile_a100c_sotamd.json) = 0.0271 (A6000: 0.024); their nominal and high ends unchanged (their own reported ratios). Originals kept."
+}

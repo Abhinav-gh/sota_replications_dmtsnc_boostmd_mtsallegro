@@ -1,0 +1,15 @@
+shard 0/4: 250000 of 1000000 conformations
+shard 0: 0/250000 in 0 s
+shard 0: 20000/250000 in 164 s
+shard 0: 40000/250000 in 178 s
+shard 0: 60000/250000 in 193 s
+shard 0: 80000/250000 in 225 s
+shard 0: 100000/250000 in 242 s
+shard 0: 120000/250000 in 280 s
+shard 0: 140000/250000 in 317 s
+shard 0: 160000/250000 in 347 s
+shard 0: 180000/250000 in 440 s
+shard 0: 200000/250000 in 506 s
+shard 0: 220000/250000 in 521 s
+shard 0: 240000/250000 in 547 s
+shard 0: 250000 conformations in 681 s -> $FROST/data/baselines/dmts_nc/labels/labels_0_of_4.pkl

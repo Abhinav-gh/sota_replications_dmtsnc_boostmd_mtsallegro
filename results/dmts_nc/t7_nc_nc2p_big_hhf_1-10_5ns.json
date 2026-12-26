@@ -1,0 +1,18 @@
+{
+ "tag": "nc_nc2p_big_hhf_1-10_5ns",
+ "paper_row": "HHF 1-10 Langevin",
+ "ns_sampled": 5.0,
+ "steps": 5002000,
+ "D_O_A2_per_ps": 0.10260461294896327,
+ "D_O_halves_A2_per_ps": [
+  0.10319700627583404,
+  0.10019086731693355
+ ],
+ "paper_D_A2_per_ps": 0.1016,
+ "paper_D_err": 0.0003,
+ "T_mean": 302.84763974447714,
+ "T_mid_mean": 306.10317250006455,
+ "rewinds": 0,
+ "ns_per_day_final": 39.31830949985409,
+ "D_O_final_json_1e-5_cm2_s": 1.0260461294896326
+}

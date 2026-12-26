@@ -1,0 +1,12 @@
+frames_ala2gas_T300_vsboost_m45.npz: teacher T 293.9 K, D 1.677 A2/ps, own spread VDOS 0.0261 RDF 0.0060
+  adaptive: VDOS 0.0185 RDF 0.0047 T +0.7 K D ratio 0.999 -> pass
+  fixed10: VDOS nan RDF 0.0962 T +nan K D ratio 309078772820.230 -> FAIL
+  fixed2: VDOS 0.0148 RDF 0.0036 T -0.9 K D ratio 1.004 -> pass
+  fixed3: VDOS 0.0288 RDF 0.0044 T +0.2 K D ratio 1.000 -> FAIL
+teacher       3200.0 ps | beta 0.960 alphaR 0.040 alphaL 0.000 | transitions 216 (67.5/ns) | hist L1 0.000
+adaptive      3200.0 ps | beta 0.968 alphaR 0.031 alphaL 0.001 | transitions 197 (61.6/ns) | hist L1 0.089
+fixed2        3200.0 ps | beta 0.958 alphaR 0.042 alphaL 0.000 | transitions 244 (76.2/ns) | hist L1 0.049
+fixed3        3200.0 ps | beta 0.969 alphaR 0.031 alphaL 0.000 | transitions 216 (67.5/ns) | hist L1 0.070
+fixed10        184.3 ps | beta 0.869 alphaR 0.083 alphaL 0.032 | transitions 76 (412.3/ns) | hist L1 0.239
+teacher copy halves L1: 0.105
+-> data/results/e13/dihedrals_ala2gas_T300_vsboost_m45.json

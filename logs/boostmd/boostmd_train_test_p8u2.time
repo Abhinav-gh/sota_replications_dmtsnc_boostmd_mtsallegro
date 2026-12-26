@@ -1,0 +1,2 @@
+gpu=5 env=mace wall_s=15848 rc=0
+cmd=bash -c python experiments/e14_baselines/boostmd.py train --model boost --run-tag _p8u --eq7 unit --eq8 paper && python experiments/e14_baselines/boostmd.py train --model boost --run-tag _p8u2 --init-from boost_p8u/best.pt --eq7 unit --eq8 paper --w-e 30000 --w-f 100 --lr 1e-4 --epochs 100 && python experiments/e14_baselines/boostmd.py test --run-tag _p8u2 --xsplus-tag _s2b

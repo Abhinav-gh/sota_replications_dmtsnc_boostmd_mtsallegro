@@ -1,0 +1,8 @@
+step 100000: T 297.3 K, T_mid 300.4 K, rewinds 48
+step 200000: T 302.1 K, T_mid 305.3 K, rewinds 96
+step 300000: T 298.8 K, T_mid 301.8 K, rewinds 145
+step 400000: T 298.2 K, T_mid 301.2 K, rewinds 194
+step 500000: T 296.9 K, T_mid 300.0 K, rewinds 244
+step 600000: T 297.2 K, T_mid 300.2 K, rewinds 294
+step 700000: T 298.0 K, T_mid 301.2 K, rewinds 344
+step 800000: T 298.3 K, T_mid 301.2 K, rewinds 392

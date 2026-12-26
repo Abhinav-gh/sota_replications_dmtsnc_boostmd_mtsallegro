@@ -1,0 +1,55 @@
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Using MACE-OFF23 MODEL for MACECalculator with $HOME/.cache/mace/MACE-OFF23_medium.model
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/calculators/mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+WARNING:root:Default dtype float32 does not match model dtype float64, converting models to float32.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/modules/models.py:86: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  "atomic_numbers", torch.tensor(atomic_numbers, dtype=torch.int64)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$HOME/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$HOME/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/ast.py:407: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+100 ps: 200 hills, last height 0.825 kJ/mol, 17.78 ms/step
+200 ps: 400 hills, last height 0.896 kJ/mol, 18.09 ms/step
+300 ps: 600 hills, last height 0.890 kJ/mol, 18.17 ms/step
+400 ps: 800 hills, last height 0.898 kJ/mol, 18.39 ms/step
+500 ps: 1000 hills, last height 0.229 kJ/mol, 18.23 ms/step
+600 ps: 1200 hills, last height 0.158 kJ/mol, 18.12 ms/step
+700 ps: 1400 hills, last height 0.149 kJ/mol, 18.06 ms/step
+800 ps: 1600 hills, last height 0.227 kJ/mol, 18.01 ms/step
+900 ps: 1800 hills, last height 0.798 kJ/mol, 17.97 ms/step
+1000 ps: 2000 hills, last height 0.156 kJ/mol, 17.94 ms/step
+1100 ps: 2200 hills, last height 0.087 kJ/mol, 17.92 ms/step
+1200 ps: 2400 hills, last height 0.268 kJ/mol, 17.90 ms/step
+1300 ps: 2600 hills, last height 0.121 kJ/mol, 17.88 ms/step
+1400 ps: 2800 hills, last height 0.409 kJ/mol, 17.87 ms/step
+1500 ps: 3000 hills, last height 0.051 kJ/mol, 17.86 ms/step
+1600 ps: 3200 hills, last height 0.161 kJ/mol, 17.85 ms/step
+1700 ps: 3400 hills, last height 0.070 kJ/mol, 17.85 ms/step
+1800 ps: 3600 hills, last height 0.087 kJ/mol, 17.85 ms/step
+1900 ps: 3800 hills, last height 0.495 kJ/mol, 17.86 ms/step
+2000 ps: 4000 hills, last height 0.202 kJ/mol, 17.88 ms/step
+2100 ps: 4200 hills, last height 0.057 kJ/mol, 17.87 ms/step
+2200 ps: 4400 hills, last height 0.048 kJ/mol, 17.86 ms/step
+2300 ps: 4600 hills, last height 0.039 kJ/mol, 17.85 ms/step
+2400 ps: 4800 hills, last height 0.046 kJ/mol, 17.84 ms/step
+2500 ps: 5000 hills, last height 0.134 kJ/mol, 17.81 ms/step
+{"engine": "boost", "ref_every": 10, "run_tag": "_p8u2", "ps": 2500.0, "finite": true, "hills": 5000, "ms_per_step": 17.814887833288008, "T_mean": 316.7584653333757, "height_kjmol": 1.2, "sigma_rad": 0.35, "pace": 500, "biasfactor": 6.0, "phi_atoms": [7, 2, 4, 6], "psi_atoms": [2, 4, 6, 3]}

@@ -1,0 +1,2 @@
+gpu=4 env=mace wall_s=1436 rc=0
+cmd=env TAG=vsboost_m45 STUDENT_TAG=m45c16L bash scripts/boost_pipeline.sh frost

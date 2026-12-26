@@ -1,0 +1,2 @@
+gpu=1 env=nequip wall_s=9028 rc=0
+cmd=python experiments/e14_baselines/mts_allegro.py train --model mts --max-epochs 100000

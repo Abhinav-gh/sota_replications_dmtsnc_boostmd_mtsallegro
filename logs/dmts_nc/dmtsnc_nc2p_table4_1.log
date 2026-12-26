@@ -1,0 +1,6 @@
+step 10000: T 302.9 K, T_mid 306.1 K, rewinds 0
+step 20000: T 302.4 K, T_mid 305.6 K, rewinds 0
+step 30000: T 303.3 K, T_mid 306.6 K, rewinds 0
+step 40000: T 303.8 K, T_mid 307.0 K, rewinds 0
+step 50000: T 302.8 K, T_mid 306.0 K, rewinds 0
+nc_nc2p_huge_hhf_1-10: 21.37 ns/day (4.042 ms/fs), T 303.0 K, D_O 1.06, rewinds 0

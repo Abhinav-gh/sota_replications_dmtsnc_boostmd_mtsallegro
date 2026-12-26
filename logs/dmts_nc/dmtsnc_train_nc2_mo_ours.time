@@ -1,0 +1,2 @@
+gpu=3 env=fennol wall_s=54202 rc=0
+cmd=fennol_train data/baselines/dmts_nc/train_student_nc2_mo_ours.yaml

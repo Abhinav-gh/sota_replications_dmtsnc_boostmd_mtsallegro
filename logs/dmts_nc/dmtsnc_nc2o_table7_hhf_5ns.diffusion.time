@@ -1,0 +1,2 @@
+gpu= env=fennol wall_s=20 rc=0
+cmd=env JAX_PLATFORMS=cpu python $WORK/analysis/dmtsnc_t7_5ns.py nc_nc2o_big_hhf_1-10_5ns

@@ -1,0 +1,205 @@
+{
+ "files": [
+  "data/results/e13/frames_ala2gas_T300_vsboost_m45.npz"
+ ],
+ "runs": {
+  "frames_ala2gas_T300_vsboost_m45": {
+   "teacher": {
+    "runs": 64,
+    "ps": 3200.0,
+    "populations_committed": {
+     "beta": 0.9604843793030513,
+     "alphaR": 0.03951562069694881,
+     "alphaL": 0.0
+    },
+    "transitions": {
+     "beta->alphaR": 108,
+     "alphaR->beta": 108
+    },
+    "n_transitions": 216,
+    "transitions_per_ns": 67.5
+   },
+   "adaptive": {
+    "runs": 64,
+    "ps": 3200.0,
+    "populations_committed": {
+     "beta": 0.9677860506693329,
+     "alphaR": 0.031492202962628564,
+     "alphaL": 0.0007217463680387409
+    },
+    "transitions": {
+     "beta->alphaR": 95,
+     "alphaR->beta": 98,
+     "beta->alphaL": 2,
+     "alphaL->beta": 2
+    },
+    "n_transitions": 197,
+    "transitions_per_ns": 61.5625
+   },
+   "fixed2": {
+    "runs": 64,
+    "ps": 3200.0,
+    "populations_committed": {
+     "beta": 0.9580176499703974,
+     "alphaR": 0.041950987123139404,
+     "alphaL": 3.1362906463267764e-05
+    },
+    "transitions": {
+     "beta->alphaR": 121,
+     "alphaR->beta": 121,
+     "alphaR->alphaL": 1,
+     "alphaL->beta": 1
+    },
+    "n_transitions": 244,
+    "transitions_per_ns": 76.25
+   },
+   "fixed3": {
+    "runs": 64,
+    "ps": 3200.0,
+    "populations_committed": {
+     "beta": 0.9686593491340644,
+     "alphaR": 0.030869458606399957,
+     "alphaL": 0.00047119225953595143
+    },
+    "transitions": {
+     "beta->alphaR": 105,
+     "alphaR->beta": 107,
+     "beta->alphaL": 1,
+     "alphaL->beta": 2,
+     "alphaR->alphaL": 1
+    },
+    "n_transitions": 216,
+    "transitions_per_ns": 67.5
+   },
+   "fixed10": {
+    "runs": 64,
+    "ps": 184.32,
+    "populations_committed": {
+     "beta": 0.8694445486576322,
+     "alphaR": 0.0825036821943625,
+     "alphaL": 0.03242676914800529
+    },
+    "transitions": {
+     "beta->alphaR": 16,
+     "alphaR->alphaL": 6,
+     "alphaL->beta": 16,
+     "beta->alphaL": 21,
+     "alphaR->beta": 11,
+     "alphaL->alphaR": 6
+    },
+    "n_transitions": 76,
+    "transitions_per_ns": 412.3263888888889
+   }
+  }
+ },
+ "pooled": {
+  "teacher": {
+   "runs": 64,
+   "ps": 3200.0,
+   "populations_committed": {
+    "beta": 0.9604843793030513,
+    "alphaR": 0.03951562069694881,
+    "alphaL": 0.0
+   },
+   "transitions": {
+    "beta->alphaR": 108,
+    "alphaR->beta": 108
+   },
+   "n_transitions": 216,
+   "transitions_per_ns": 67.5,
+   "hist_L1_vs_teacher": 0.0
+  },
+  "adaptive": {
+   "runs": 64,
+   "ps": 3200.0,
+   "populations_committed": {
+    "beta": 0.9677860506693329,
+    "alphaR": 0.031492202962628564,
+    "alphaL": 0.0007217463680387409
+   },
+   "transitions": {
+    "beta->alphaR": 95,
+    "alphaR->beta": 98,
+    "beta->alphaL": 2,
+    "alphaL->beta": 2
+   },
+   "n_transitions": 197,
+   "transitions_per_ns": 61.5625,
+   "hist_L1_vs_teacher": 0.08862500000000001,
+   "halves_L1_vs_teacher": [
+    0.08422500000000001,
+    0.122175
+   ]
+  },
+  "fixed2": {
+   "runs": 64,
+   "ps": 3200.0,
+   "populations_committed": {
+    "beta": 0.9580176499703974,
+    "alphaR": 0.041950987123139404,
+    "alphaL": 3.1362906463267764e-05
+   },
+   "transitions": {
+    "beta->alphaR": 121,
+    "alphaR->beta": 121,
+    "alphaR->alphaL": 1,
+    "alphaL->beta": 1
+   },
+   "n_transitions": 244,
+   "transitions_per_ns": 76.25,
+   "hist_L1_vs_teacher": 0.04892500000000001,
+   "halves_L1_vs_teacher": [
+    0.08167499999999998,
+    0.0885
+   ]
+  },
+  "fixed3": {
+   "runs": 64,
+   "ps": 3200.0,
+   "populations_committed": {
+    "beta": 0.9686593491340644,
+    "alphaR": 0.030869458606399957,
+    "alphaL": 0.00047119225953595143
+   },
+   "transitions": {
+    "beta->alphaR": 105,
+    "alphaR->beta": 107,
+    "beta->alphaL": 1,
+    "alphaL->beta": 2,
+    "alphaR->alphaL": 1
+   },
+   "n_transitions": 216,
+   "transitions_per_ns": 67.5,
+   "hist_L1_vs_teacher": 0.0696375,
+   "halves_L1_vs_teacher": [
+    0.114975,
+    0.07205
+   ]
+  },
+  "fixed10": {
+   "runs": 64,
+   "ps": 184.32,
+   "populations_committed": {
+    "beta": 0.8694445486576322,
+    "alphaR": 0.0825036821943625,
+    "alphaL": 0.03242676914800529
+   },
+   "transitions": {
+    "beta->alphaR": 16,
+    "alphaR->alphaL": 6,
+    "alphaL->beta": 16,
+    "beta->alphaL": 21,
+    "alphaR->beta": 11,
+    "alphaL->alphaR": 6
+   },
+   "n_transitions": 76,
+   "transitions_per_ns": 412.3263888888889,
+   "hist_L1_vs_teacher": 0.23866249999999997,
+   "halves_L1_vs_teacher": [
+    0.28251597222222224,
+    0.3210840277777778
+   ]
+  }
+ },
+ "teacher_copy_halves_L1": 0.104975
+}

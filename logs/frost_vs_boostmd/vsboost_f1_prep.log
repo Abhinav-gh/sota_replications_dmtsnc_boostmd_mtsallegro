@@ -1,0 +1,484 @@
+$FROST/experiments/e1_redundancy/fast_trajectory.py:118: DeprecationWarning: Use thermalize_momenta
+  MaxwellBoltzmannDistribution(atoms, temperature_K=args.temp, rng=np.random.default_rng(args.seed))
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Using MACE-OFF23 MODEL for MACECalculator with $HOME/.cache/mace/MACE-OFF23_medium.model
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/calculators/mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+WARNING:root:Default dtype float32 does not match model dtype float64, converting models to float32.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/modules/models.py:86: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  "atomic_numbers", torch.tensor(atomic_numbers, dtype=torch.int64)
+Warp DeprecationWarning: warp.config.quiet is deprecated; use warp.config.log_level = warp.LOG_WARNING to suppress the init banner.
+ala2gas: 1408 atoms, teacher off-medium, 5000 + 10000 steps at 1 fs, Langevin 0.01/fs
+  equilibrating 500/5000  5s  9.5 ms/step  T=291K
+  equilibrating 1000/5000  10s  9.5 ms/step  T=294K
+  equilibrating 1500/5000  14s  9.6 ms/step  T=281K
+  equilibrating 2000/5000  19s  9.6 ms/step  T=292K
+  equilibrating 2500/5000  24s  9.6 ms/step  T=286K
+  equilibrating 3000/5000  29s  9.6 ms/step  T=304K
+  equilibrating 3500/5000  34s  9.6 ms/step  T=287K
+  equilibrating 4000/5000  38s  9.6 ms/step  T=302K
+  equilibrating 4500/5000  43s  9.6 ms/step  T=282K
+  equilibrating 5000/5000  48s  9.6 ms/step  T=287K
+  step 1000/10000  13s  12.8 ms/step  rebuilds=92  T=294K
+  step 2000/10000  26s  13.0 ms/step  rebuilds=184  T=300K
+  step 3000/10000  39s  13.0 ms/step  rebuilds=276  T=290K
+  step 4000/10000  52s  13.1 ms/step  rebuilds=368  T=291K
+  step 5000/10000  68s  13.6 ms/step  rebuilds=461  T=293K
+  step 6000/10000  82s  13.7 ms/step  rebuilds=554  T=294K
+  step 7000/10000  97s  13.9 ms/step  rebuilds=646  T=292K
+  step 8000/10000  119s  14.9 ms/step  rebuilds=738  T=289K
+  step 9000/10000  140s  15.5 ms/step  rebuilds=831  T=295K
+done -> $FROST/data/trajectories/ala2gas_T300.h5
+$HOME/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/tempfile.py:1019: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/wp_pch_g9cm4hts'>
+  _warnings.warn(warn_message, ResourceWarning)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Downloading MACE model from 'https://github.com/ACEsuit/mace-mp/releases/download/mace_mp_0/<time>-mace-128-L1_epoch-199.model'
+
+Downloading: 0.6% (0.2 MB / 42.4 MB)
+Downloading: 1.2% (0.5 MB / 42.4 MB)
+Downloading: 1.8% (0.8 MB / 42.4 MB)
+Downloading: 2.4% (1.0 MB / 42.4 MB)
+Downloading: 3.0% (1.2 MB / 42.4 MB)
+Downloading: 3.5% (1.5 MB / 42.4 MB)
+Downloading: 4.1% (1.8 MB / 42.4 MB)
+Downloading: 4.7% (2.0 MB / 42.4 MB)
+Downloading: 5.3% (2.2 MB / 42.4 MB)
+Downloading: 5.9% (2.5 MB / 42.4 MB)
+Downloading: 6.5% (2.8 MB / 42.4 MB)
+Downloading: 7.1% (3.0 MB / 42.4 MB)
+Downloading: 7.7% (3.2 MB / 42.4 MB)
+Downloading: 8.3% (3.5 MB / 42.4 MB)
+Downloading: 8.9% (3.8 MB / 42.4 MB)
+Downloading: 9.4% (4.0 MB / 42.4 MB)
+Downloading: 10.0% (4.2 MB / 42.4 MB)
+Downloading: 10.6% (4.5 MB / 42.4 MB)
+Downloading: 11.2% (4.8 MB / 42.4 MB)
+Downloading: 11.8% (5.0 MB / 42.4 MB)
+Downloading: 12.4% (5.2 MB / 42.4 MB)
+Downloading: 13.0% (5.5 MB / 42.4 MB)
+Downloading: 13.6% (5.8 MB / 42.4 MB)
+Downloading: 14.2% (6.0 MB / 42.4 MB)
+Downloading: 14.8% (6.2 MB / 42.4 MB)
+Downloading: 15.3% (6.5 MB / 42.4 MB)
+Downloading: 15.9% (6.8 MB / 42.4 MB)
+Downloading: 16.5% (7.0 MB / 42.4 MB)
+Downloading: 17.1% (7.2 MB / 42.4 MB)
+Downloading: 17.7% (7.5 MB / 42.4 MB)
+Downloading: 18.3% (7.8 MB / 42.4 MB)
+Downloading: 18.9% (8.0 MB / 42.4 MB)
+Downloading: 19.5% (8.2 MB / 42.4 MB)
+Downloading: 20.1% (8.5 MB / 42.4 MB)
+Downloading: 20.7% (8.8 MB / 42.4 MB)
+Downloading: 21.2% (9.0 MB / 42.4 MB)
+Downloading: 21.8% (9.2 MB / 42.4 MB)
+Downloading: 22.4% (9.5 MB / 42.4 MB)
+Downloading: 23.0% (9.8 MB / 42.4 MB)
+Downloading: 23.6% (10.0 MB / 42.4 MB)
+Downloading: 24.2% (10.2 MB / 42.4 MB)
+Downloading: 24.8% (10.5 MB / 42.4 MB)
+Downloading: 25.4% (10.8 MB / 42.4 MB)
+Downloading: 26.0% (11.0 MB / 42.4 MB)
+Downloading: 26.6% (11.2 MB / 42.4 MB)
+Downloading: 27.1% (11.5 MB / 42.4 MB)
+Downloading: 27.7% (11.8 MB / 42.4 MB)
+Downloading: 28.3% (12.0 MB / 42.4 MB)
+Downloading: 28.9% (12.2 MB / 42.4 MB)
+Downloading: 29.5% (12.5 MB / 42.4 MB)
+Downloading: 30.1% (12.8 MB / 42.4 MB)
+Downloading: 30.7% (13.0 MB / 42.4 MB)
+Downloading: 31.3% (13.2 MB / 42.4 MB)
+Downloading: 31.9% (13.5 MB / 42.4 MB)
+Downloading: 32.5% (13.8 MB / 42.4 MB)
+Downloading: 33.0% (14.0 MB / 42.4 MB)
+Downloading: 33.6% (14.2 MB / 42.4 MB)
+Downloading: 34.2% (14.5 MB / 42.4 MB)
+Downloading: 34.8% (14.8 MB / 42.4 MB)
+Downloading: 35.4% (15.0 MB / 42.4 MB)
+Downloading: 36.0% (15.2 MB / 42.4 MB)
+Downloading: 36.6% (15.5 MB / 42.4 MB)
+Downloading: 37.2% (15.8 MB / 42.4 MB)
+Downloading: 37.8% (16.0 MB / 42.4 MB)
+Downloading: 38.4% (16.2 MB / 42.4 MB)
+Downloading: 38.9% (16.5 MB / 42.4 MB)
+Downloading: 39.5% (16.8 MB / 42.4 MB)
+Downloading: 40.1% (17.0 MB / 42.4 MB)
+Downloading: 40.7% (17.2 MB / 42.4 MB)
+Downloading: 41.3% (17.5 MB / 42.4 MB)
+Downloading: 41.9% (17.8 MB / 42.4 MB)
+Downloading: 42.5% (18.0 MB / 42.4 MB)
+Downloading: 43.1% (18.2 MB / 42.4 MB)
+Downloading: 43.7% (18.5 MB / 42.4 MB)
+Downloading: 44.3% (18.8 MB / 42.4 MB)
+Downloading: 44.8% (19.0 MB / 42.4 MB)
+Downloading: 45.4% (19.2 MB / 42.4 MB)
+Downloading: 46.0% (19.5 MB / 42.4 MB)
+Downloading: 46.6% (19.8 MB / 42.4 MB)
+Downloading: 47.2% (20.0 MB / 42.4 MB)
+Downloading: 47.8% (20.2 MB / 42.4 MB)
+Downloading: 48.4% (20.5 MB / 42.4 MB)
+Downloading: 49.0% (20.8 MB / 42.4 MB)
+Downloading: 49.6% (21.0 MB / 42.4 MB)
+Downloading: 50.2% (21.2 MB / 42.4 MB)
+Downloading: 50.7% (21.5 MB / 42.4 MB)
+Downloading: 51.3% (21.8 MB / 42.4 MB)
+Downloading: 51.9% (22.0 MB / 42.4 MB)
+Downloading: 52.5% (22.2 MB / 42.4 MB)
+Downloading: 53.1% (22.5 MB / 42.4 MB)
+Downloading: 53.7% (22.8 MB / 42.4 MB)
+Downloading: 54.3% (23.0 MB / 42.4 MB)
+Downloading: 54.9% (23.2 MB / 42.4 MB)
+Downloading: 55.5% (23.5 MB / 42.4 MB)
+Downloading: 56.1% (23.8 MB / 42.4 MB)
+Downloading: 56.7% (24.0 MB / 42.4 MB)
+Downloading: 57.2% (24.2 MB / 42.4 MB)
+Downloading: 57.8% (24.5 MB / 42.4 MB)
+Downloading: 58.4% (24.8 MB / 42.4 MB)
+Downloading: 59.0% (25.0 MB / 42.4 MB)
+Downloading: 59.6% (25.2 MB / 42.4 MB)
+Downloading: 60.2% (25.5 MB / 42.4 MB)
+Downloading: 60.8% (25.8 MB / 42.4 MB)
+Downloading: 61.4% (26.0 MB / 42.4 MB)
+Downloading: 62.0% (26.2 MB / 42.4 MB)
+Downloading: 62.6% (26.5 MB / 42.4 MB)
+Downloading: 63.1% (26.8 MB / 42.4 MB)
+Downloading: 63.7% (27.0 MB / 42.4 MB)
+Downloading: 64.3% (27.2 MB / 42.4 MB)
+Downloading: 64.9% (27.5 MB / 42.4 MB)
+Downloading: 65.5% (27.8 MB / 42.4 MB)
+Downloading: 66.1% (28.0 MB / 42.4 MB)
+Downloading: 66.7% (28.2 MB / 42.4 MB)
+Downloading: 67.3% (28.5 MB / 42.4 MB)
+Downloading: 67.9% (28.8 MB / 42.4 MB)
+Downloading: 68.5% (29.0 MB / 42.4 MB)
+Downloading: 69.0% (29.2 MB / 42.4 MB)
+Downloading: 69.6% (29.5 MB / 42.4 MB)
+Downloading: 70.2% (29.8 MB / 42.4 MB)
+Downloading: 70.8% (30.0 MB / 42.4 MB)
+Downloading: 71.4% (30.2 MB / 42.4 MB)
+Downloading: 72.0% (30.5 MB / 42.4 MB)
+Downloading: 72.6% (30.8 MB / 42.4 MB)
+Downloading: 73.2% (31.0 MB / 42.4 MB)
+Downloading: 73.8% (31.2 MB / 42.4 MB)
+Downloading: 74.4% (31.5 MB / 42.4 MB)
+Downloading: 74.9% (31.8 MB / 42.4 MB)
+Downloading: 75.5% (32.0 MB / 42.4 MB)
+Downloading: 76.1% (32.2 MB / 42.4 MB)
+Downloading: 76.7% (32.5 MB / 42.4 MB)
+Downloading: 77.3% (32.8 MB / 42.4 MB)
+Downloading: 77.9% (33.0 MB / 42.4 MB)
+Downloading: 78.5% (33.2 MB / 42.4 MB)
+Downloading: 79.1% (33.5 MB / 42.4 MB)
+Downloading: 79.7% (33.8 MB / 42.4 MB)
+Downloading: 80.3% (34.0 MB / 42.4 MB)
+Downloading: 80.8% (34.2 MB / 42.4 MB)
+Downloading: 81.4% (34.5 MB / 42.4 MB)
+Downloading: 82.0% (34.8 MB / 42.4 MB)
+Downloading: 82.6% (35.0 MB / 42.4 MB)
+Downloading: 83.2% (35.2 MB / 42.4 MB)
+Downloading: 83.8% (35.5 MB / 42.4 MB)
+Downloading: 84.4% (35.8 MB / 42.4 MB)
+Downloading: 85.0% (36.0 MB / 42.4 MB)
+Downloading: 85.6% (36.2 MB / 42.4 MB)
+Downloading: 86.2% (36.5 MB / 42.4 MB)
+Downloading: 86.7% (36.8 MB / 42.4 MB)
+Downloading: 87.3% (37.0 MB / 42.4 MB)
+Downloading: 87.9% (37.2 MB / 42.4 MB)
+Downloading: 88.5% (37.5 MB / 42.4 MB)
+Downloading: 89.1% (37.8 MB / 42.4 MB)
+Downloading: 89.7% (38.0 MB / 42.4 MB)
+Downloading: 90.3% (38.2 MB / 42.4 MB)
+Downloading: 90.9% (38.5 MB / 42.4 MB)
+Downloading: 91.5% (38.8 MB / 42.4 MB)
+Downloading: 92.1% (39.0 MB / 42.4 MB)
+Downloading: 92.6% (39.2 MB / 42.4 MB)
+Downloading: 93.2% (39.5 MB / 42.4 MB)
+Downloading: 93.8% (39.8 MB / 42.4 MB)
+Downloading: 94.4% (40.0 MB / 42.4 MB)
+Downloading: 95.0% (40.2 MB / 42.4 MB)
+Downloading: 95.6% (40.5 MB / 42.4 MB)
+Downloading: 96.2% (40.8 MB / 42.4 MB)
+Downloading: 96.8% (41.0 MB / 42.4 MB)
+Downloading: 97.4% (41.2 MB / 42.4 MB)
+Downloading: 98.0% (41.5 MB / 42.4 MB)
+Downloading: 98.5% (41.8 MB / 42.4 MB)
+Downloading: 99.1% (42.0 MB / 42.4 MB)
+Downloading: 99.7% (42.2 MB / 42.4 MB)
+Downloading: 100.0% (42.4 MB / 42.4 MB)
+Cached MACE model to $HOME/.cache/mace/20231203mace128L1_epoch199model
+Using Materials Project MACE for MACECalculator with $HOME/.cache/mace/20231203mace128L1_epoch199model
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/calculators/mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+WARNING:root:Default dtype float32 does not match model dtype float64, converting models to float32.
+Downloading MACE model from 'https://github.com/ACEsuit/mace-mp/releases/download/mace_mp_0/<time>-mace-128-L0_energy_epoch-249.model'
+
+Downloading: 0.8% (0.2 MB / 31.1 MB)
+Downloading: 1.6% (0.5 MB / 31.1 MB)
+Downloading: 2.4% (0.8 MB / 31.1 MB)
+Downloading: 3.2% (1.0 MB / 31.1 MB)
+Downloading: 4.0% (1.2 MB / 31.1 MB)
+Downloading: 4.8% (1.5 MB / 31.1 MB)
+Downloading: 5.6% (1.8 MB / 31.1 MB)
+Downloading: 6.4% (2.0 MB / 31.1 MB)
+Downloading: 7.2% (2.2 MB / 31.1 MB)
+Downloading: 8.0% (2.5 MB / 31.1 MB)
+Downloading: 8.9% (2.8 MB / 31.1 MB)
+Downloading: 9.7% (3.0 MB / 31.1 MB)
+Downloading: 10.5% (3.2 MB / 31.1 MB)
+Downloading: 11.3% (3.5 MB / 31.1 MB)
+Downloading: 12.1% (3.8 MB / 31.1 MB)
+Downloading: 12.9% (4.0 MB / 31.1 MB)
+Downloading: 13.7% (4.2 MB / 31.1 MB)
+Downloading: 14.5% (4.5 MB / 31.1 MB)
+Downloading: 15.3% (4.8 MB / 31.1 MB)
+Downloading: 16.1% (5.0 MB / 31.1 MB)
+Downloading: 16.9% (5.2 MB / 31.1 MB)
+Downloading: 17.7% (5.5 MB / 31.1 MB)
+Downloading: 18.5% (5.8 MB / 31.1 MB)
+Downloading: 19.3% (6.0 MB / 31.1 MB)
+Downloading: 20.1% (6.2 MB / 31.1 MB)
+Downloading: 20.9% (6.5 MB / 31.1 MB)
+Downloading: 21.7% (6.8 MB / 31.1 MB)
+Downloading: 22.5% (7.0 MB / 31.1 MB)
+Downloading: 23.3% (7.2 MB / 31.1 MB)
+Downloading: 24.1% (7.5 MB / 31.1 MB)
+Downloading: 24.9% (7.8 MB / 31.1 MB)
+Downloading: 25.7% (8.0 MB / 31.1 MB)
+Downloading: 26.6% (8.2 MB / 31.1 MB)
+Downloading: 27.4% (8.5 MB / 31.1 MB)
+Downloading: 28.2% (8.8 MB / 31.1 MB)
+Downloading: 29.0% (9.0 MB / 31.1 MB)
+Downloading: 29.8% (9.2 MB / 31.1 MB)
+Downloading: 30.6% (9.5 MB / 31.1 MB)
+Downloading: 31.4% (9.8 MB / 31.1 MB)
+Downloading: 32.2% (10.0 MB / 31.1 MB)
+Downloading: 33.0% (10.2 MB / 31.1 MB)
+Downloading: 33.8% (10.5 MB / 31.1 MB)
+Downloading: 34.6% (10.8 MB / 31.1 MB)
+Downloading: 35.4% (11.0 MB / 31.1 MB)
+Downloading: 36.2% (11.2 MB / 31.1 MB)
+Downloading: 37.0% (11.5 MB / 31.1 MB)
+Downloading: 37.8% (11.8 MB / 31.1 MB)
+Downloading: 38.6% (12.0 MB / 31.1 MB)
+Downloading: 39.4% (12.2 MB / 31.1 MB)
+Downloading: 40.2% (12.5 MB / 31.1 MB)
+Downloading: 41.0% (12.8 MB / 31.1 MB)
+Downloading: 41.8% (13.0 MB / 31.1 MB)
+Downloading: 42.6% (13.2 MB / 31.1 MB)
+Downloading: 43.4% (13.5 MB / 31.1 MB)
+Downloading: 44.3% (13.8 MB / 31.1 MB)
+Downloading: 45.1% (14.0 MB / 31.1 MB)
+Downloading: 45.9% (14.2 MB / 31.1 MB)
+Downloading: 46.7% (14.5 MB / 31.1 MB)
+Downloading: 47.5% (14.8 MB / 31.1 MB)
+Downloading: 48.3% (15.0 MB / 31.1 MB)
+Downloading: 49.1% (15.2 MB / 31.1 MB)
+Downloading: 49.9% (15.5 MB / 31.1 MB)
+Downloading: 50.7% (15.8 MB / 31.1 MB)
+Downloading: 51.5% (16.0 MB / 31.1 MB)
+Downloading: 52.3% (16.2 MB / 31.1 MB)
+Downloading: 53.1% (16.5 MB / 31.1 MB)
+Downloading: 53.9% (16.8 MB / 31.1 MB)
+Downloading: 54.7% (17.0 MB / 31.1 MB)
+Downloading: 55.5% (17.2 MB / 31.1 MB)
+Downloading: 56.3% (17.5 MB / 31.1 MB)
+Downloading: 57.1% (17.8 MB / 31.1 MB)
+Downloading: 57.9% (18.0 MB / 31.1 MB)
+Downloading: 58.7% (18.2 MB / 31.1 MB)
+Downloading: 59.5% (18.5 MB / 31.1 MB)
+Downloading: 60.3% (18.8 MB / 31.1 MB)
+Downloading: 61.1% (19.0 MB / 31.1 MB)
+Downloading: 62.0% (19.2 MB / 31.1 MB)
+Downloading: 62.8% (19.5 MB / 31.1 MB)
+Downloading: 63.6% (19.8 MB / 31.1 MB)
+Downloading: 64.4% (20.0 MB / 31.1 MB)
+Downloading: 65.2% (20.2 MB / 31.1 MB)
+Downloading: 66.0% (20.5 MB / 31.1 MB)
+Downloading: 66.8% (20.8 MB / 31.1 MB)
+Downloading: 67.6% (21.0 MB / 31.1 MB)
+Downloading: 68.4% (21.2 MB / 31.1 MB)
+Downloading: 69.2% (21.5 MB / 31.1 MB)
+Downloading: 70.0% (21.8 MB / 31.1 MB)
+Downloading: 70.8% (22.0 MB / 31.1 MB)
+Downloading: 71.6% (22.2 MB / 31.1 MB)
+Downloading: 72.4% (22.5 MB / 31.1 MB)
+Downloading: 73.2% (22.8 MB / 31.1 MB)
+Downloading: 74.0% (23.0 MB / 31.1 MB)
+Downloading: 74.8% (23.2 MB / 31.1 MB)
+Downloading: 75.6% (23.5 MB / 31.1 MB)
+Downloading: 76.4% (23.8 MB / 31.1 MB)
+Downloading: 77.2% (24.0 MB / 31.1 MB)
+Downloading: 78.0% (24.2 MB / 31.1 MB)
+Downloading: 78.8% (24.5 MB / 31.1 MB)
+Downloading: 79.7% (24.8 MB / 31.1 MB)
+Downloading: 80.5% (25.0 MB / 31.1 MB)
+Downloading: 81.3% (25.2 MB / 31.1 MB)
+Downloading: 82.1% (25.5 MB / 31.1 MB)
+Downloading: 82.9% (25.8 MB / 31.1 MB)
+Downloading: 83.7% (26.0 MB / 31.1 MB)
+Downloading: 84.5% (26.2 MB / 31.1 MB)
+Downloading: 85.3% (26.5 MB / 31.1 MB)
+Downloading: 86.1% (26.8 MB / 31.1 MB)
+Downloading: 86.9% (27.0 MB / 31.1 MB)
+Downloading: 87.7% (27.2 MB / 31.1 MB)
+Downloading: 88.5% (27.5 MB / 31.1 MB)
+Downloading: 89.3% (27.8 MB / 31.1 MB)
+Downloading: 90.1% (28.0 MB / 31.1 MB)
+Downloading: 90.9% (28.2 MB / 31.1 MB)
+Downloading: 91.7% (28.5 MB / 31.1 MB)
+Downloading: 92.5% (28.8 MB / 31.1 MB)
+Downloading: 93.3% (29.0 MB / 31.1 MB)
+Downloading: 94.1% (29.2 MB / 31.1 MB)
+Downloading: 94.9% (29.5 MB / 31.1 MB)
+Downloading: 95.7% (29.8 MB / 31.1 MB)
+Downloading: 96.5% (30.0 MB / 31.1 MB)
+Downloading: 97.4% (30.2 MB / 31.1 MB)
+Downloading: 98.2% (30.5 MB / 31.1 MB)
+Downloading: 99.0% (30.8 MB / 31.1 MB)
+Downloading: 99.8% (31.0 MB / 31.1 MB)
+Downloading: 100.0% (31.1 MB / 31.1 MB)
+Cached MACE model to $HOME/.cache/mace/20231210mace128L0_energy_epoch249model
+Using Materials Project MACE for MACECalculator with $HOME/.cache/mace/20231210mace128L0_energy_epoch249model
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/calculators/mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+WARNING:root:Default dtype float32 does not match model dtype float64, converting models to float32.
+Using MACE-OFF23 MODEL for MACECalculator with $HOME/.cache/mace/MACE-OFF23_medium.model
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/calculators/mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+WARNING:root:Default dtype float32 does not match model dtype float64, converting models to float32.
+Downloading MACE model from 'https://raw.githubusercontent.com/ACEsuit/mace-off/main/mace_off23/MACE-OFF23_small.model'
+The model is distributed under the Academic Software License (ASL) license, see https://github.com/gabor1/ASL 
+ To use the model you accept the terms of the license.
+ASL is based on the Gnu Public License, but does not permit commercial use
+
+Downloading: 3.6% (0.2 MB / 7.0 MB)
+Downloading: 7.1% (0.5 MB / 7.0 MB)
+Downloading: 10.7% (0.8 MB / 7.0 MB)
+Downloading: 14.3% (1.0 MB / 7.0 MB)
+Downloading: 17.8% (1.2 MB / 7.0 MB)
+Downloading: 21.4% (1.5 MB / 7.0 MB)
+Downloading: 25.0% (1.8 MB / 7.0 MB)
+Downloading: 28.5% (2.0 MB / 7.0 MB)
+Downloading: 32.1% (2.2 MB / 7.0 MB)
+Downloading: 35.7% (2.5 MB / 7.0 MB)
+Downloading: 39.2% (2.8 MB / 7.0 MB)
+Downloading: 42.8% (3.0 MB / 7.0 MB)
+Downloading: 46.4% (3.2 MB / 7.0 MB)
+Downloading: 50.0% (3.5 MB / 7.0 MB)
+Downloading: 53.5% (3.8 MB / 7.0 MB)
+Downloading: 57.1% (4.0 MB / 7.0 MB)
+Downloading: 60.7% (4.2 MB / 7.0 MB)
+Downloading: 64.2% (4.5 MB / 7.0 MB)
+Downloading: 67.8% (4.8 MB / 7.0 MB)
+Downloading: 71.4% (5.0 MB / 7.0 MB)
+Downloading: 74.9% (5.2 MB / 7.0 MB)
+Downloading: 78.5% (5.5 MB / 7.0 MB)
+Downloading: 82.1% (5.8 MB / 7.0 MB)
+Downloading: 85.6% (6.0 MB / 7.0 MB)
+Downloading: 89.2% (6.2 MB / 7.0 MB)
+Downloading: 92.8% (6.5 MB / 7.0 MB)
+Downloading: 96.3% (6.8 MB / 7.0 MB)
+Downloading: 99.9% (7.0 MB / 7.0 MB)
+Downloading: 100.0% (7.0 MB / 7.0 MB)
+Cached MACE model to $HOME/.cache/mace/MACE-OFF23_small.model
+Using MACE-OFF23 MODEL for MACECalculator with $HOME/.cache/mace/MACE-OFF23_small.model
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/calculators/mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+WARNING:root:Default dtype float32 does not match model dtype float64, converting models to float32.
+Using MACE-OFF23 MODEL for MACECalculator with $HOME/.cache/mace/MACE-OFF23_medium.model
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/calculators/mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+WARNING:root:Default dtype float32 does not match model dtype float64, converting models to float32.
+Using MACE-OFF23 MODEL for MACECalculator with $HOME/.cache/mace/MACE-OFF23_medium.model
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/calculators/mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+WARNING:root:Default dtype float32 does not match model dtype float64, converting models to float32.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/modules/models.py:86: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  "atomic_numbers", torch.tensor(atomic_numbers, dtype=torch.int64)
+ala2gas_T300_f45c16: h_R(4) student 85.4 vs small 17.9 meV/A | level 191 vs 39 | acc(16) 0.00 vs 0.00 | c_S vs e3nn 0.010 vs cueq 0.022 [190s]
+-> $FROST/data/results/e5/student_replay_f45c16.json
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Using MACE-OFF23 MODEL for MACECalculator with $HOME/.cache/mace/MACE-OFF23_medium.model
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/calculators/mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+WARNING:root:Default dtype float32 does not match model dtype float64, converting models to float32.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/modules/models.py:86: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  "atomic_numbers", torch.tensor(atomic_numbers, dtype=torch.int64)
+$FROST/src/frost/neighbours.py:127: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  lengths = torch.as_tensor(np.diag(cell64), dtype=x.dtype, device=x.device)
+$FROST/src/frost/students.py:40: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  checkpoint = torch.load(path, map_location=device)
+teacher: 8.58 ms/fs
+adaptive: 10.33 ms/fs (0.83x) | reached 10.0 ps | mean k 1.0 | rollbacks 1 refusals 0 | staleness 9.930 mean 12.426 max | energy end -0.01528750925155526
+fixed2: 5.70 ms/fs (1.51x) | reached 10.0 ps | mean k 2.0 | rollbacks 0 refusals 0 | staleness 19.067 mean 21.530 max | energy end 0.1968894616352786
+-> $FROST/data/results/e13/frames_ala2gas_T300_pernve.npz
+-> $FROST/data/results/e13/md_ala2gas_T300_pernve.json
+ala2gas_T300: fastest period 8.97 fs (0.22 T = 1.97 fs) -> data/results/e13/ala2gas_T300_period.json

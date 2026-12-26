@@ -1,0 +1,90 @@
+{
+ "files": [
+  "data/results/e13/frames_ala2gas_T300_boostmd10_vsboost.npz"
+ ],
+ "runs": {
+  "frames_ala2gas_T300_boostmd10_vsboost": {
+   "teacher": {
+    "runs": 64,
+    "ps": 3200.0,
+    "populations_committed": {
+     "beta": 0.9657932868611084,
+     "alphaR": 0.0341614232838191,
+     "alphaL": 4.528985507246377e-05
+    },
+    "transitions": {
+     "beta->alphaR": 117,
+     "alphaR->beta": 120,
+     "beta->alphaL": 1,
+     "alphaL->beta": 1
+    },
+    "n_transitions": 239,
+    "transitions_per_ns": 74.6875
+   },
+   "boostmd10": {
+    "runs": 64,
+    "ps": 3200.0,
+    "populations_committed": {
+     "beta": 0.3305995406719113,
+     "alphaR": 0.29214872497892813,
+     "alphaL": 0.37725173434916065
+    },
+    "transitions": {
+     "beta->alphaR": 327,
+     "alphaR->beta": 296,
+     "alphaR->alphaL": 326,
+     "alphaL->alphaR": 307,
+     "alphaL->beta": 285,
+     "beta->alphaL": 292
+    },
+    "n_transitions": 1833,
+    "transitions_per_ns": 572.8125
+   }
+  }
+ },
+ "pooled": {
+  "teacher": {
+   "runs": 64,
+   "ps": 3200.0,
+   "populations_committed": {
+    "beta": 0.9657932868611084,
+    "alphaR": 0.0341614232838191,
+    "alphaL": 4.528985507246377e-05
+   },
+   "transitions": {
+    "beta->alphaR": 117,
+    "alphaR->beta": 120,
+    "beta->alphaL": 1,
+    "alphaL->beta": 1
+   },
+   "n_transitions": 239,
+   "transitions_per_ns": 74.6875,
+   "hist_L1_vs_teacher": 0.0
+  },
+  "boostmd10": {
+   "runs": 64,
+   "ps": 3200.0,
+   "populations_committed": {
+    "beta": 0.3305995406719113,
+    "alphaR": 0.29214872497892813,
+    "alphaL": 0.37725173434916065
+   },
+   "transitions": {
+    "beta->alphaR": 327,
+    "alphaR->beta": 296,
+    "alphaR->alphaL": 326,
+    "alphaL->alphaR": 307,
+    "alphaL->beta": 285,
+    "beta->alphaL": 292
+   },
+   "n_transitions": 1833,
+   "transitions_per_ns": 572.8125,
+   "hist_L1_vs_teacher": 1.6906625,
+   "halves_L1_vs_teacher": [
+    1.698075,
+    1.727925
+   ]
+  }
+ },
+ "teacher_copy_halves_L1": 0.126475
+}

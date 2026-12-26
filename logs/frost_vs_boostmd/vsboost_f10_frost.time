@@ -1,0 +1,2 @@
+gpu=4 env=mace wall_s=1391 rc=0
+cmd=env TAG=vsboost_f10 FRICTION=0.01 bash scripts/boost_pipeline.sh frost

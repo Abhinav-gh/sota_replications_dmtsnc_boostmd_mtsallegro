@@ -1,0 +1,2 @@
+gpu=2 env=fennol wall_s=763 rc=0
+cmd=python experiments/e14_baselines/dmts_nc.py label --shard 0/4

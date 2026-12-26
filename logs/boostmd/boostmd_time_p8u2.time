@@ -1,0 +1,2 @@
+gpu=4 env=mace wall_s=78 rc=0
+cmd=python experiments/e14_baselines/boostmd.py time --run-tag _p8u2 --xsplus-tag _s2b

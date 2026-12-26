@@ -1,0 +1,46 @@
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Using MACE-OFF23 MODEL for MACECalculator with $HOME/.cache/mace/MACE-OFF23_medium.model
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/calculators/mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+WARNING:root:Default dtype float32 does not match model dtype float64, converting models to float32.
+$FROST/.venvs/frost-mace/lib/python3.12/site-packages/mace/modules/models.py:86: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  "atomic_numbers", torch.tensor(atomic_numbers, dtype=torch.int64)
+100 ps: 200 hills, last height 0.369 kJ/mol, 40.10 ms/step
+200 ps: 400 hills, last height 0.376 kJ/mol, 40.29 ms/step
+300 ps: 600 hills, last height 0.286 kJ/mol, 40.18 ms/step
+400 ps: 800 hills, last height 0.158 kJ/mol, 40.25 ms/step
+500 ps: 1000 hills, last height 0.182 kJ/mol, 40.34 ms/step
+600 ps: 1200 hills, last height 0.424 kJ/mol, 40.35 ms/step
+700 ps: 1400 hills, last height 0.102 kJ/mol, 40.38 ms/step
+800 ps: 1600 hills, last height 0.101 kJ/mol, 40.32 ms/step
+900 ps: 1800 hills, last height 0.086 kJ/mol, 40.28 ms/step
+1000 ps: 2000 hills, last height 0.061 kJ/mol, 40.24 ms/step
+1100 ps: 2200 hills, last height 0.085 kJ/mol, 40.19 ms/step
+1200 ps: 2400 hills, last height 0.107 kJ/mol, 40.12 ms/step
+1300 ps: 2600 hills, last height 0.386 kJ/mol, 40.06 ms/step
+1400 ps: 2800 hills, last height 0.105 kJ/mol, 39.99 ms/step
+1500 ps: 3000 hills, last height 0.182 kJ/mol, 39.97 ms/step
+1600 ps: 3200 hills, last height 0.058 kJ/mol, 40.01 ms/step
+1700 ps: 3400 hills, last height 0.598 kJ/mol, 40.05 ms/step
+1800 ps: 3600 hills, last height 0.043 kJ/mol, 40.18 ms/step
+1900 ps: 3800 hills, last height 0.283 kJ/mol, 40.59 ms/step
+2000 ps: 4000 hills, last height 0.105 kJ/mol, 40.95 ms/step
+2100 ps: 4200 hills, last height 0.060 kJ/mol, 41.26 ms/step
+2200 ps: 4400 hills, last height 0.037 kJ/mol, 41.55 ms/step
+2300 ps: 4600 hills, last height 0.049 kJ/mol, 41.83 ms/step
+2400 ps: 4800 hills, last height 0.043 kJ/mol, 42.06 ms/step
+2500 ps: 5000 hills, last height 0.271 kJ/mol, 42.25 ms/step

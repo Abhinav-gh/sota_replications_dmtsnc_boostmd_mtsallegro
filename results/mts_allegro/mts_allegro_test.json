@@ -1,0 +1,56 @@
+{
+ "paper_table1": {
+  "allegro": [
+   2.4,
+   40.3,
+   77.4
+  ],
+  "mts": [
+   1.6,
+   35.5,
+   76.9
+  ],
+  "mts_inner": [
+   12.5,
+   72.5,
+   118.3
+  ]
+ },
+ "n_test": 493,
+ "allegro_last": {
+  "loss": 0.009404871472008587,
+  "energy_mae_meV_per_atom": 1.521560383885867,
+  "force_mae_meV_per_A": 32.88534963041242,
+  "force_rmse_meV_per_A": 68.55282878860602
+ },
+ "mts_last": {
+  "loss": 0.009177806459432614,
+  "energy_mae_meV_per_atom": 1.4556325381294704,
+  "force_mae_meV_per_A": 34.47665198954,
+  "force_rmse_meV_per_A": 67.72132047582514
+ },
+ "mts_inner_last": {
+  "loss": 0.028700886084795086,
+  "energy_mae_meV_per_atom": 5.7763150168761515,
+  "force_mae_meV_per_A": 76.16363403863126,
+  "force_rmse_meV_per_A": 119.61656417498047
+ },
+ "allegro_best": {
+  "loss": 0.009243482164184939,
+  "energy_mae_meV_per_atom": 1.2720545611907494,
+  "force_mae_meV_per_A": 32.98364058732907,
+  "force_rmse_meV_per_A": 67.95969364947017
+ },
+ "mts_best": {
+  "loss": 0.008827596280948466,
+  "energy_mae_meV_per_atom": 2.4710258533831717,
+  "force_mae_meV_per_A": 33.80007327425297,
+  "force_rmse_meV_per_A": 66.40214047628112
+ },
+ "mts_inner_best": {
+  "loss": 0.02816545322945225,
+  "energy_mae_meV_per_atom": 5.25813483667482,
+  "force_mae_meV_per_A": 75.28416621231042,
+  "force_rmse_meV_per_A": 118.54045099425025
+ }
+}

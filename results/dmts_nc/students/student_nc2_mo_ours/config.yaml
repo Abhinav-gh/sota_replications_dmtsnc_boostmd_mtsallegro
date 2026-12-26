@@ -1,0 +1,120 @@
+device: cuda:0
+output_directory: $FROST/data/baselines/dmts_nc/student_nc2_mo_ours
+log_file: train.log
+training:
+  batch_size: 128
+  max_epochs: 2200
+  nbatch_per_epoch: 1000
+  nbatch_per_validation: 50
+  ema_decay: 0.99
+  metrics_ema_decay: 0.9
+  gpu_preprocessing: true
+  nblist_add_atoms: 200
+  nblist_mult_size: 1.2
+  nblist_add_neigh: 10
+  weight_decay: 0.001
+  zero_nans: true
+  optimizer: muon
+  init_lr: 1.0e-05
+  lr: 0.0005
+  final_lr: 1.0e-06
+  onecycle_epochs: 2000
+  peak_epoch: 500
+  dspath: $FROST/data/baselines/dmts_nc/spice2_subset_labels_maceoffS.pkl
+  default_loss_type: mse
+  random_rotation: true
+  loss:
+    f:
+      key: nc_forces
+      ref: forces
+      weight: 1000.0
+      energy_unit: ev
+      display_unit: kcalpermol
+      threshold: 1.5
+model:
+  cutoff: 3.5
+  energy_unit: ev
+  preprocessing:
+    graph:
+      switch_params:
+        switch_type: polynomial
+        p: 8.0
+        trainable: true
+  modules:
+    species_encoding:
+      module_name: species_encoding
+      encoding: electronic_structure
+      zmax: 86
+      trainable: false
+    species_embedding:
+      module_name: NEURAL_NET
+      neurons:
+      - 256
+      - 64
+      activation: swish
+      use_bias: true
+      input_key: species_encoding
+    static_charges:
+      module_name: charge_hypothesis
+      embedding_key: species_embedding
+      total_charge_key: total_charge
+      ncharges: 8
+      mode: qeq
+    concat_charge:
+      module_name: concatenate
+      keys:
+      - species_encoding
+      - static_charges
+      output_key: species_encoding
+    charge_embedding:
+      module_name: NEURAL_NET
+      neurons:
+      - 256
+      - 64
+      activation: swish
+      input_key: species_encoding
+      output_key: species_embedding
+    embedding:
+      module_name: RASTER
+      dim: 64
+      lmax: 1
+      scal_heads: 16
+      tens_heads: 4
+      att_dim: 16
+      nlayers: 2
+      att_activation: swish
+      activation: swish
+      update_hidden:
+      - 96
+      - 64
+      radial_basis:
+        dim: 16
+        basis: bessel
+        trainable: false
+      species_encoding: species_embedding
+      embedding_key: embedding
+      graph_key: graph
+      ignore_parity: false
+    nc_pair:
+      module_name: PAIR_FORCES
+      embedding_key: embedding
+      graph_key: graph
+      intermediate_dim: 4
+      activation: identity
+      output_key: nc_pair
+      radial_basis:
+        dim: 16
+        basis: bessel
+        trainable: false
+      tensors_key: embedding_tensor
+    repulsion:
+      module_name: REPULSION_NLH
+      graph_key: graph
+      trainable: false
+      direct_forces_key: rep_forces
+    nc_forces:
+      module_name: ADD
+      keys:
+      - nc_pair
+      - rep_forces
+      output_key: nc_forces

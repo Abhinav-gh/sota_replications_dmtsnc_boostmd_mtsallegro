@@ -1,0 +1,9 @@
+$FROST/experiments/e14_baselines/mts_allegro.py:285: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return float(o[AtomicDataDict.TOTAL_ENERGY_KEY]), o[AtomicDataDict.FORCE_KEY].detach().double()
+allegro {"k": 1, "ms_per_fs": 1162.2971085936995, "drift_meV_per_atom_per_ps": NaN, "energy_range_meV_per_atom": 0.2426513785321731, "mean_T_late": 162.74101019765592, "rebuilds": {"inner": 686}}
+mts2 {"k": 2, "ms_per_fs": 650.1102166120982, "drift_meV_per_atom_per_ps": NaN, "energy_range_meV_per_atom": 0.2531117287580855, "mean_T_late": 163.94548325915326, "rebuilds": {"inner": 684, "outer": 672}}
+mts4 {"k": 4, "ms_per_fs": 360.1300395786995, "drift_meV_per_atom_per_ps": NaN, "energy_range_meV_per_atom": 0.2333917536016088, "mean_T_late": 161.00251405752877, "rebuilds": {"inner": 682, "outer": 646}}
+mts6 {"k": 6, "ms_per_fs": 263.7263500895002, "drift_meV_per_atom_per_ps": NaN, "energy_range_meV_per_atom": 0.9997663785761688, "mean_T_late": 167.94520792900178, "rebuilds": {"inner": 687, "outer": 627}}
+mts8 {"k": 8, "ms_per_fs": 215.05639037340296, "drift_meV_per_atom_per_ps": NaN, "energy_range_meV_per_atom": 1.5583312150265556, "mean_T_late": 167.56344892218397, "rebuilds": {"inner": 685, "outer": 611}}
+{"allegro": [1.0, NaN], "mts2": [1.7878462434427613, NaN], "mts4": [3.2274372611443924, NaN], "mts6": [4.407208867067145, NaN], "mts8": [5.4046155363046875, NaN]}

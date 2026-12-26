@@ -1,0 +1,2 @@
+gpu=7 env=mace wall_s=110078 rc=143
+cmd=python experiments/e14_baselines/boostmd.py metad --engine ref --ps 5000 --checkpoint-ps 50 --resume

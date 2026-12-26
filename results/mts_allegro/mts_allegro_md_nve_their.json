@@ -1,0 +1,69 @@
+{
+ "atoms": 192,
+ "dt_fs": 0.5,
+ "ps": 100.0,
+ "h_mass": 1.008,
+ "their_start": true,
+ "arms": {
+  "allegro": {
+   "k": 1,
+   "ms_per_fs": 153.92472416517992,
+   "drift_meV_per_atom_per_ps": -9.13225175482086e-06,
+   "energy_range_meV_per_atom": 0.19441133961663581,
+   "mean_T_late": 169.93827521151402,
+   "rebuilds": {
+    "inner": 5110
+   },
+   "speedup": 1.0
+  },
+  "mts2": {
+   "k": 2,
+   "ms_per_fs": 92.60507451692015,
+   "drift_meV_per_atom_per_ps": -5.528676304136156e-05,
+   "energy_range_meV_per_atom": 0.19644302615779452,
+   "mean_T_late": 166.2615364049127,
+   "rebuilds": {
+    "inner": 5101,
+    "outer": 5042
+   },
+   "speedup": 1.6621629534681264
+  },
+  "mts4": {
+   "k": 4,
+   "ms_per_fs": 53.613996700200076,
+   "drift_meV_per_atom_per_ps": 0.00023202807502721657,
+   "energy_range_meV_per_atom": 0.1882511856383644,
+   "mean_T_late": 168.8218581610138,
+   "rebuilds": {
+    "inner": 5033,
+    "outer": 4850
+   },
+   "speedup": 2.870980222308357
+  },
+  "mts6": {
+   "k": 6,
+   "ms_per_fs": 40.96351745251974,
+   "drift_meV_per_atom_per_ps": 0.08123252698445949,
+   "energy_range_meV_per_atom": 8.214133078581654,
+   "mean_T_late": 192.9193618109659,
+   "rebuilds": {
+    "inner": 5398,
+    "outer": 5039
+   },
+   "speedup": 3.7576051505731165
+  },
+  "mts8": {
+   "k": 8,
+   "ms_per_fs": 34.81058829243993,
+   "drift_meV_per_atom_per_ps": 0.24077686054409422,
+   "energy_range_meV_per_atom": 21.856454469641903,
+   "mean_T_late": 247.8083468298732,
+   "rebuilds": {
+    "inner": 5966,
+    "outer": 5371
+   },
+   "speedup": 4.421778881530964
+  }
+ },
+ "minimised_energy_eV": -30049.943453275697
+}

@@ -1,0 +1,2 @@
+gpu=4 env=fennol wall_s=114394 rc=143
+cmd=python experiments/e14_baselines/dmts_nc.py md --box data/baselines/dmts/waterbig.xyz --cell 36.342 --ps 20000 --sample-fs 1000 --checkpoint-ps 100 --resume --log-every 10000 --tag sts_fennix_4800_20ns
